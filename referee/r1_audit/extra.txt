@@ -1,0 +1,14 @@
+components 3821 [    79   1332   8616 228655]
+draw [   426   1384   6769 129339]
+draw [   434   1404   6756 129641]
+draw [   471   1438   6951 129062]
+quality [('XE356', np.int64(0)), ('XE369', np.int64(0)), ('XE413', np.int64(0)), ('XE415', np.int64(0)), ('XE422', np.int64(17)), ('XE472', np.int64(0)), ('XE475', np.int64(0)), ('XE532', np.int64(0))]
+shift {'stat': 'mean', 'window': '[-1,+1]', 'RR': 1.079993209284169, 'n_days': 313, 'n_plates': 642, 'n_days_in_window': 52, 'n_plates_in_window': 112, 'p_shift': 0.6609116022099447, 'null_shift_median': 0.9877790192360734, 'n_shift': 2895, 'null_shift_q': [0.7031890948928325, 1.4055595514584633], 'p_lunar': 0.6363636363636364, 'null_lunar_median': 0.9899160785937057, 'n_lunar': 98, 'null_lunar_q': [0.715820915835557, 1.3566605024865985], 'p_year': 0.6666666666666666, 'null_year_median': 1.0472702193212575, 'n_year': 14, 'null_year_q': [0.8298190896808034, 1.4155518514357293]}
+cal {'window': '[-1,+1]', 'n_days': 2718, 'days_in_window': 350, 'transient_days_in_window': 52, 'days_out': 2368, 'transient_days_out': 257, 'RR_any': 1.3689382990550307, 'fisher_p': np.float64(0.03046296434191353), 'RR_observing_schedule_alone': np.float64(1.3531428571428572), 'fisher_p_schedule': np.float64(0.038585471756922285), 'observing_days': 312}
+shift {'stat': 'mean', 'window': '[-1,+1]', 'RR': 1.0840686553569394, 'n_days': 313, 'n_plates': 644, 'n_days_in_window': 52, 'n_plates_in_window': 112, 'p_shift': 0.6395027624309392, 'null_shift_median': 0.9880564408058468, 'n_shift': 2895, 'null_shift_q': [0.7012871774537981, 1.4097162171917201], 'p_lunar': 0.5959595959595959, 'null_lunar_median': 0.9911302970621116, 'n_lunar': 98, 'null_lunar_q': [0.7150802263530434, 1.3610175641478728], 'p_year': 0.6666666666666666, 'null_year_median': 1.0611712745027688, 'n_year': 14, 'null_year_q': [0.835372597614465, 1.4033366997222938]}
+cal {'window': '[-1,+1]', 'n_days': 2718, 'days_in_window': 350, 'transient_days_in_window': 52, 'days_out': 2368, 'transient_days_out': 257, 'RR_any': 1.3689382990550307, 'fisher_p': np.float64(0.03046296434191353), 'RR_observing_schedule_alone': np.float64(1.3531428571428572), 'fisher_p_schedule': np.float64(0.038585471756922285), 'observing_days': 312}
+stat
+any     49
+mean    23
+dtype: int64
+pub 575.7108486439195 0.3937929069391941

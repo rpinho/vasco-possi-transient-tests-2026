@@ -1,0 +1,26 @@
+nice: setpriority: Operation not permitted
+h1_variants_spatial 96 96
+R2,R3 discrepancies 0.0 0.0
+h2_variants 378 378
+block p 0.000999000999000999 369 7.105427357601002e-15
+h2_variants_within2 126 1
+block p 0.001998001998001998 123 5.684341886080802e-14
+25 24 0.8041735068367553 0.9655493030419912 clock
+end      15
+mid       4
+ctrl      3
+start     2
+Name: count, dtype: int64
+24 23 0.8041735068367553 0.9655493030419912 clock
+end      15
+mid       4
+start     2
+ctrl      2
+Name: count, dtype: int64
+25 23 0.8041735068367553 0.9655493030419912 clock
+end      15
+mid       4
+start     2
+ctrl      2
+Name: count, dtype: int64
+duplicates 0

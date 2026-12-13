@@ -1,0 +1,20 @@
+nice: setpriority: Operation not permitted
+data/SHA256SUMS_ALL.txt 679
+data/raw/SHA256SUMS 4
+ctrl/cylinder 435 453.67 669.3346456692914
+ctrl/umbra 382 420.86 623.4665354330708
+start/cylinder 349 398.75 591.1889763779527
+start/umbra 322 380.83 560.6102362204724
+mid/cylinder 466 470.37 671.0334645669292
+mid/umbra 423 422.70000000000005 621.7677165354331
+sciRep.html [\w.-]+@[\w.-]+\.\w+ 6
+sciRep.html \b(?:api_key|access_token|password)\b 1
+b26_res.html [\w.-]+@[\w.-]+\.\w+ 1
+b26_search.html [\w.-]+@[\w.-]+\.\w+ 1
+n           107875
+A3           17873
+A4            1329
+A5              71
+max_line       616
+dtype: int64 6 28 1294
+B 271.1367726502085 [0.9338067091751961, 0.8624464946257062, 0.7609055976941548, 0.6105122106709223]

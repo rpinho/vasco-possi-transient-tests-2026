@@ -1,0 +1,4 @@
+ref N-b A4 mean 251.0 sd 19.5 (384s)
+C3a {'recovery': 0.9845, 'det_rate': 0.17}
+/Users/ricardo/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown: {'/mp-d36jiat7', '/mp-a9yucsth', '/mp-8xgplbya', '/mp-bhrxvx5t', '/mp-vxdpyzkz'}
+  warnings.warn(

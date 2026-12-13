@@ -1,0 +1,14 @@
+C1a g 0.0 {'mean_R1': 0.9966093545608719, 'sd_R1': 0.06818438172381946, 'det_rate': 0.09, 'expected_R1_approx': 1.0}
+C1a g 0.1 {'mean_R1': 0.9335947508831464, 'sd_R1': 0.06602901965505337, 'det_rate': 0.255, 'expected_R1_approx': 0.9}
+C1a g 0.2 {'mean_R1': 0.8621071366802334, 'sd_R1': 0.06206496048778482, 'det_rate': 0.65, 'expected_R1_approx': 0.8}
+C1a g 0.33 {'mean_R1': 0.7617107810959862, 'sd_R1': 0.056381468667190994, 'det_rate': 0.945, 'expected_R1_approx': 0.6699999999999999}
+C1a g 0.5 {'mean_R1': 0.6096533623070229, 'sd_R1': 0.048087750568194025, 'det_rate': 0.995, 'expected_R1_approx': 0.5}
+<repo>/src/h1_shadow.py:207: RuntimeWarning: Mean of empty slice
+  phi[pl['reg']] = float(imf[1:].mean())  # images other than identity (identity is sunlit by construction)
+<repo>/.venv/lib/python3.14/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+C1b {'fp_rate_005': 0.0625, 'fp_rate_two_sided': None, 'n': 400, 'p_quantiles': [0.041908091908091916, 0.23826173826173824, 0.5369630369630369, 0.7834665334665335, 0.9590909090909091]}
+C1c shift -20 {'mean_R1': 0.7724197696142706, 'det_rate': 0.95}
+C1c shift 0 {'mean_R1': 0.7576881784275368, 'det_rate': 0.92}
+C1c shift 20 {'mean_R1': 0.856344093495788, 'det_rate': 0.63}
+PASS {'C1a': True, 'C1b': True}

@@ -1,0 +1,177 @@
+date_utc,time_utc,local_date,country,operation,shot_name,site,lat,lon,type,yield_kt,source_url
+1951-01-27,13:45,1951-01-27,USA,Ranger,Able,NTS Area 5 ~,36.8051,-115.9502,airdrop,1,https://en.wikipedia.org/wiki/Operation_Ranger ; https://www.osti.gov/servlets/purl/1351809
+1951-01-28,13:52,1951-01-28,USA,Ranger,Baker 1,NTS Area 5 ~,36.8051,-115.9502,airdrop,8,https://en.wikipedia.org/wiki/Operation_Ranger ; https://www.osti.gov/servlets/purl/1351809
+1951-02-01,13:47,1951-02-01,USA,Ranger,Easy,NTS Area 5 ~,36.8051,-115.9502,airdrop,1,https://en.wikipedia.org/wiki/Operation_Ranger ; https://www.osti.gov/servlets/purl/1351809
+1951-02-02,13:49,1951-02-02,USA,Ranger,Baker 2,NTS Area 5 ~,36.8051,-115.9502,airdrop,8,https://en.wikipedia.org/wiki/Operation_Ranger ; https://www.osti.gov/servlets/purl/1351809
+1951-02-06,13:47,1951-02-06,USA,Ranger,Fox,NTS Area 5,36.8051,-115.9502,airdrop,22,https://en.wikipedia.org/wiki/Operation_Ranger ; https://www.osti.gov/servlets/purl/1351809
+1951-04-07,18:34,1951-04-08,USA,Greenhouse,Dog,"Runit (Yvonne), Enewetak Atoll",11.551866,162.347893,tower,81,https://en.wikipedia.org/wiki/Operation_Greenhouse ; https://www.osti.gov/servlets/purl/1351809
+1951-04-20,18:27,1951-04-21,USA,Greenhouse,Easy,"Enjebi (Janet), Enewetak Atoll",11.6654,162.2338,tower,47,https://en.wikipedia.org/wiki/Operation_Greenhouse ; https://www.osti.gov/servlets/purl/1351809
+1951-05-08,21:30,1951-05-09,USA,Greenhouse,George,"Ebiriru (Ruby), Enewetak Atoll",11.6243,162.3039,tower,225,https://en.wikipedia.org/wiki/Operation_Greenhouse ; https://www.osti.gov/servlets/purl/1351809
+1951-05-24,18:17,1951-05-25,USA,Greenhouse,Item,"Enjebi (Janet), Enewetak Atoll",11.6693,162.2415,tower,45.5,https://en.wikipedia.org/wiki/Operation_Greenhouse ; https://www.osti.gov/servlets/purl/1351809
+1951-09-24,06:19,1951-09-24,USSR,1949-51 Soviet tests,2 (Joe 2),"Ground Zero, Semipalatinsk, Kazakhstan",50.43,77.83,tower,38.3,https://en.wikipedia.org/wiki/1949–51_Soviet_nuclear_tests
+1951-10-18,03:53,1951-10-18,USSR,1949-51 Soviet tests,3 (Joe 3),"Ground Zero, Semipalatinsk, Kazakhstan",50.422046,77.789446,airdrop,42,https://en.wikipedia.org/wiki/1949–51_Soviet_nuclear_tests
+1951-10-22,14:00,1951-10-22,USA,Buster-Jangle,Able,NTS Area 7,37.08325,-116.0247,tower,0.05,https://en.wikipedia.org/wiki/Operation_Buster–Jangle ; https://www.osti.gov/servlets/purl/1351809
+1951-10-28,15:20,1951-10-28,USA,Buster-Jangle,Baker,NTS Area 7,37.08495,-116.021125,airdrop,3.5,https://en.wikipedia.org/wiki/Operation_Buster–Jangle ; https://www.osti.gov/servlets/purl/1351809
+1951-10-30,15:00,1951-10-30,USA,Buster-Jangle,Charlie,NTS Area 7,37.08495,-116.02125,airdrop,14,https://en.wikipedia.org/wiki/Operation_Buster–Jangle ; https://www.osti.gov/servlets/purl/1351809
+1951-11-01,15:30,1951-11-01,USA,Buster-Jangle,Dog,NTS Area 7,37.08455,-116.02085,airdrop,21,https://en.wikipedia.org/wiki/Operation_Buster–Jangle ; https://www.osti.gov/servlets/purl/1351809
+1951-11-05,16:30,1951-11-05,USA,Buster-Jangle,Easy,NTS Area 7,37.0919,-116.0253,airdrop,31,https://en.wikipedia.org/wiki/Operation_Buster–Jangle ; https://www.osti.gov/servlets/purl/1351809
+1951-11-19,17:00,1951-11-19,USA,Buster-Jangle,Sugar,NTS Area 9,37.131467,-116.039417,surface,1.2,https://en.wikipedia.org/wiki/Operation_Buster–Jangle ; https://www.osti.gov/servlets/purl/1351809
+1951-11-29,20:00,1951-11-29,USA,Buster-Jangle,Uncle,NTS Area 10,37.169792,-116.043312,underground,1.2,https://en.wikipedia.org/wiki/Operation_Buster–Jangle ; https://www.osti.gov/servlets/purl/1351809
+1952-04-01,17:00,1952-04-01,USA,Tumbler-Snapper,Able,NTS Area 5,36.797966,-115.936418,airdrop,1,https://en.wikipedia.org/wiki/Operation_Tumbler–Snapper ; https://www.osti.gov/servlets/purl/1351809
+1952-04-15,17:30,1952-04-15,USA,Tumbler-Snapper,Baker,NTS Area 7,37.08412,-116.020306,airdrop,1,https://en.wikipedia.org/wiki/Operation_Tumbler–Snapper ; https://www.osti.gov/servlets/purl/1351809
+1952-04-22,17:30,1952-04-22,USA,Tumbler-Snapper,Charlie,NTS Area 7,37.0844,-116.021143,airdrop,31,https://en.wikipedia.org/wiki/Operation_Tumbler–Snapper ; https://www.osti.gov/servlets/purl/1351809
+1952-05-01,16:30,1952-05-01,USA,Tumbler-Snapper,Dog,NTS Area 7,37.08412,-116.02114,airdrop,19,https://en.wikipedia.org/wiki/Operation_Tumbler–Snapper ; https://www.osti.gov/servlets/purl/1351809
+1952-05-07,12:15,1952-05-07,USA,Tumbler-Snapper,Easy,NTS Area 1,37.05304,-116.103504,tower,12,https://en.wikipedia.org/wiki/Operation_Tumbler–Snapper ; https://www.osti.gov/servlets/purl/1351809
+1952-05-25,12:00,1952-05-25,USA,Tumbler-Snapper,Fox,NTS Area 4,37.095488,-116.103616,tower,11,https://en.wikipedia.org/wiki/Operation_Tumbler–Snapper ; https://www.osti.gov/servlets/purl/1351809
+1952-06-01,11:55,1952-06-01,USA,Tumbler-Snapper,George,NTS Area 3,37.095488,-116.103616,tower,15,https://en.wikipedia.org/wiki/Operation_Tumbler–Snapper ; https://www.osti.gov/servlets/purl/1351809
+1952-06-05,11:55,1952-06-05,USA,Tumbler-Snapper,How,NTS Area 2,37.138372,-116.118258,tower,14,https://en.wikipedia.org/wiki/Operation_Tumbler–Snapper ; https://www.osti.gov/servlets/purl/1351809
+1952-10-02,23:59,1952-10-03,UK,Hurricane,Hurricane,"Trimouille Island, Montebello Islands, Western Australia",-20.40528,115.56639,barge,25,https://en.wikipedia.org/wiki/Operation_Hurricane
+1952-10-31,19:15,1952-11-01,USA,Ivy,Mike,"Elugelab (Flora), Enewetak Atoll",11.667,162.1899,surface,10400,https://en.wikipedia.org/wiki/Operation_Ivy ; https://www.osti.gov/servlets/purl/1351809
+1952-11-15,23:30,1952-11-16,USA,Ivy,King,"Runit (Yvonne), Enewetak Atoll",11.5588,162.3454,airdrop,500,https://en.wikipedia.org/wiki/Operation_Ivy ; https://www.osti.gov/servlets/purl/1351809
+1953-03-17,13:20,1953-03-17,USA,Upshot-Knothole,Annie,NTS Area 3,37.095488,-116.103616,tower,16,https://en.wikipedia.org/wiki/Operation_Upshot–Knothole ; https://www.osti.gov/servlets/purl/1351809
+1953-03-24,13:10,1953-03-24,USA,Upshot-Knothole,Nancy,NTS Area 4,37.095488,-116.103616,tower,24,https://en.wikipedia.org/wiki/Operation_Upshot–Knothole ; https://www.osti.gov/servlets/purl/1351809
+1953-03-31,13:00,1953-03-31,USA,Upshot-Knothole,Ruth,NTS Area 7,37.085291,-116.022137,tower,0.2,https://en.wikipedia.org/wiki/Operation_Upshot–Knothole ; https://www.osti.gov/servlets/purl/1351809
+1953-04-06,15:30,1953-04-06,USA,Upshot-Knothole,Dixie,NTS Area 7,37.084604,-116.020654,airdrop,11,https://en.wikipedia.org/wiki/Operation_Upshot–Knothole ; https://www.osti.gov/servlets/purl/1351809
+1953-04-11,12:45,1953-04-11,USA,Upshot-Knothole,Ray,NTS Area 4,37.098891,-116.093345,tower,0.22,https://en.wikipedia.org/wiki/Operation_Upshot–Knothole ; https://www.osti.gov/servlets/purl/1351809
+1953-04-18,12:35,1953-04-18,USA,Upshot-Knothole,Badger,NTS Area 2,37.138372,-116.118258,tower,23,https://en.wikipedia.org/wiki/Operation_Upshot–Knothole ; https://www.osti.gov/servlets/purl/1351809
+1953-04-25,12:30,1953-04-25,USA,Upshot-Knothole,Simon,NTS Area 1,37.05304,-116.103504,tower,43,https://en.wikipedia.org/wiki/Operation_Upshot–Knothole ; https://www.osti.gov/servlets/purl/1351809
+1953-05-08,15:30,1953-05-08,USA,Upshot-Knothole,Encore,NTS Area 5,36.797923,-115.929776,airdrop,27,https://en.wikipedia.org/wiki/Operation_Upshot–Knothole ; https://www.osti.gov/servlets/purl/1351809
+1953-05-19,12:05,1953-05-19,USA,Upshot-Knothole,Harry,NTS Area 3,37.040342,-116.026241,tower,32,https://en.wikipedia.org/wiki/Operation_Upshot–Knothole ; https://www.osti.gov/servlets/purl/1351809
+1953-05-25,15:30,1953-05-25,USA,Upshot-Knothole,Grable,"Launch from NTS Areas 5, 11, Frenchman Flat: 5 , elv: 950 +; Detonation over NTS",36.797923,-115.929776,artillery,15,https://en.wikipedia.org/wiki/Operation_Upshot–Knothole ; https://www.osti.gov/servlets/purl/1351809
+1953-06-04,11:15,1953-06-04,USA,Upshot-Knothole,Climax,NTS Area 7,37.087549,-116.019208,airdrop,61,https://en.wikipedia.org/wiki/Operation_Upshot–Knothole ; https://www.osti.gov/servlets/purl/1351809
+1953-08-12,,1953-08-12,USSR,1953 Soviet tests,4 Usilennaya (reinforced?) (Joe 4),"Ground Zero, Semipalatinsk, Kazakhstan",50.437991,77.814119,tower,400,https://en.wikipedia.org/wiki/1953_Soviet_nuclear_tests
+1953-08-23,02:00,1953-08-23,USSR,1953 Soviet tests,5 Tatyana (Joe 5),"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,airdrop,28,https://en.wikipedia.org/wiki/1953_Soviet_nuclear_tests
+1953-09-03,,1953-09-03,USSR,1953 Soviet tests,6 (Joe 6),"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,airdrop,5.8,https://en.wikipedia.org/wiki/1953_Soviet_nuclear_tests
+1953-09-08,,1953-09-08,USSR,1953 Soviet tests,7,"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,airdrop,1.6,https://en.wikipedia.org/wiki/1953_Soviet_nuclear_tests
+1953-09-10,,1953-09-10,USSR,1953 Soviet tests,8 (Joe 7),"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,airdrop,4.9,https://en.wikipedia.org/wiki/1953_Soviet_nuclear_tests
+1953-10-14,21:30,1953-10-15,UK,Totem,Totem 1,"Emu Field, SA",-28.69849,132.37159,tower,10,https://en.wikipedia.org/wiki/Operation_Totem
+1953-10-26,21:30,1953-10-27,UK,Totem,Totem 2,"Emu Field, SA",-28.7122,132.3773,tower,8,https://en.wikipedia.org/wiki/Operation_Totem
+1954-02-28,18:45,1954-03-01,USA,Castle,Bravo,"Namu (Charlie), Bikini Atoll",11.69713,165.2742,surface,15000,https://en.wikipedia.org/wiki/Operation_Castle ; https://www.osti.gov/servlets/purl/1351809
+1954-03-26,18:30,1954-03-27,USA,Castle,Romeo,"Yurochi aka Irioj (Dog), Bikini Atoll",11.69713,165.2742,barge,11000,https://en.wikipedia.org/wiki/Operation_Castle ; https://www.osti.gov/servlets/purl/1351809
+1954-04-06,18:20,1954-04-07,USA,Castle,Koon,"Eninmen (Tare), Bikini Atoll",11.503166,165.36945,surface,110,https://en.wikipedia.org/wiki/Operation_Castle ; https://www.osti.gov/servlets/purl/1351809
+1954-04-25,18:05,1954-04-26,USA,Castle,Union,"Yurochi aka Irioj (Dog), Bikini Atoll",11.679,165.3915,barge,6900,https://en.wikipedia.org/wiki/Operation_Castle ; https://www.osti.gov/servlets/purl/1351809
+1954-05-04,18:10,1954-05-05,USA,Castle,Yankee 2,"Yurochi aka Irioj (Dog), Bikini Atoll",11.679,165.3915,barge,13500,https://en.wikipedia.org/wiki/Operation_Castle ; https://www.osti.gov/servlets/purl/1351809
+1954-05-13,18:20,1954-05-14,USA,Castle,Nectar,"Elugelab (Flora), Enewetak Atoll",11.6666,162.19,barge,1700,https://en.wikipedia.org/wiki/Operation_Castle ; https://www.osti.gov/servlets/purl/1351809
+1954-09-14,06:33,1954-09-14,USSR,1954 Soviet tests,9 (Joe 8),"Orenburg, Russia",52.64418,52.80547,airdrop,40,https://en.wikipedia.org/wiki/1954_Soviet_nuclear_tests
+1954-09-29,,1954-09-29,USSR,1954 Soviet tests,10,"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,atmospheric,0.2,https://en.wikipedia.org/wiki/1954_Soviet_nuclear_tests
+1954-10-01,,1954-10-01,USSR,1954 Soviet tests,11,"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,atmospheric,0.03,https://en.wikipedia.org/wiki/1954_Soviet_nuclear_tests
+1954-10-03,,1954-10-03,USSR,1954 Soviet tests,12 (Joe 9),"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,atmospheric,2,https://en.wikipedia.org/wiki/1954_Soviet_nuclear_tests
+1954-10-05,03:00,1954-10-05,USSR,1954 Soviet tests,13 (Joe 10),"Ground Zero, Semipalatinsk, Kazakhstan",50.416,77.74,surface,4,https://en.wikipedia.org/wiki/1954_Soviet_nuclear_tests
+1954-10-08,,1954-10-08,USSR,1954 Soviet tests,14 (Joe 11),"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,atmospheric,0.8,https://en.wikipedia.org/wiki/1954_Soviet_nuclear_tests
+1954-10-19,,1954-10-19,USSR,1954 Soviet tests,15,"Ground Zero, Semipalatinsk, Kazakhstan",50.372,77.825,tower,0.001,https://en.wikipedia.org/wiki/1954_Soviet_nuclear_tests
+1954-10-23,,1954-10-23,USSR,1954 Soviet tests,16 (Joe 12),"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,atmospheric,62,https://en.wikipedia.org/wiki/1954_Soviet_nuclear_tests
+1954-10-26,,1954-10-26,USSR,1954 Soviet tests,17 (Joe 13),"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,atmospheric,2.8,https://en.wikipedia.org/wiki/1954_Soviet_nuclear_tests
+1954-10-30,04:00,1954-10-30,USSR,1954 Soviet tests,18 (Joe 14),"Ground Zero, Semipalatinsk, Kazakhstan",50.416,77.74,airdrop,10,https://en.wikipedia.org/wiki/1954_Soviet_nuclear_tests
+1955-02-18,20:00,1955-02-18,USA,Teapot,Wasp,NTS Area 7,37.086535,-116.022735,airdrop,1,https://en.wikipedia.org/wiki/Operation_Teapot ; https://www.osti.gov/servlets/purl/1351809
+1955-02-22,13:45,1955-02-22,USA,Teapot,Moth,NTS Area 3,37.095488,-116.103616,tower,2,https://en.wikipedia.org/wiki/Operation_Teapot ; https://www.osti.gov/servlets/purl/1351809
+1955-03-01,13:30,1955-03-01,USA,Teapot,Tesla,NTS Area 9b,37.125389,-116.048387,tower,7,https://en.wikipedia.org/wiki/Operation_Teapot ; https://www.osti.gov/servlets/purl/1351809
+1955-03-07,13:20,1955-03-07,USA,Teapot,Turk,NTS Area 2,37.138372,-116.118258,tower,43,https://en.wikipedia.org/wiki/Operation_Teapot ; https://www.osti.gov/servlets/purl/1351809
+1955-03-12,13:20,1955-03-12,USA,Teapot,Hornet,NTS Area 3a,37.040342,-116.026241,tower,4,https://en.wikipedia.org/wiki/Operation_Teapot ; https://www.osti.gov/servlets/purl/1351809
+1955-03-22,13:05,1955-03-22,USA,Teapot,Bee,NTS Area 7,37.09478,-116.024575,tower,8,https://en.wikipedia.org/wiki/Operation_Teapot ; https://www.osti.gov/servlets/purl/1351809
+1955-03-23,20:30,1955-03-23,USA,Teapot,ESS,NTS Area 10,37.168412,-116.044669,underground,1,https://en.wikipedia.org/wiki/Operation_Teapot ; https://www.osti.gov/servlets/purl/1351809
+1955-03-29,12:55,1955-03-29,USA,Teapot,Apple-1,NTS Area 4,37.095488,-116.103616,tower,14,https://en.wikipedia.org/wiki/Operation_Teapot ; https://www.osti.gov/servlets/purl/1351809
+1955-03-29,18:00,1955-03-29,USA,Teapot,Wasp Prime,NTS Area 7,37.086535,-116.022735,airdrop,3.2,https://en.wikipedia.org/wiki/Operation_Teapot ; https://www.osti.gov/servlets/purl/1351809
+1955-04-06,18:00,1955-04-06,USA,Teapot,HA,NTS Area 1,37.028664,-116.058714,airdrop,3.2,https://en.wikipedia.org/wiki/Operation_Teapot ; https://www.osti.gov/servlets/purl/1351809
+1955-04-09,12:30,1955-04-09,USA,Teapot,Post,NTS Area 9,37.12209,-116.035276,tower,2,https://en.wikipedia.org/wiki/Operation_Teapot ; https://www.osti.gov/servlets/purl/1351809
+1955-04-15,19:15,1955-04-15,USA,Teapot,MET,NTS Area 5,36.797923,-115.929776,tower,22,https://en.wikipedia.org/wiki/Operation_Teapot ; https://www.osti.gov/servlets/purl/1351809
+1955-05-05,12:10,1955-05-05,USA,Teapot,Apple-2,NTS Area 1,37.05304,-116.103504,tower,29,https://en.wikipedia.org/wiki/Operation_Teapot ; https://www.osti.gov/servlets/purl/1351809
+1955-05-14,20:00,1955-05-14,USA,Wigwam,Wigwam,Pacific Ocean off California,28.73334,-126.266743,underwater,30,https://en.wikipedia.org/wiki/Operation_Wigwam ; https://www.osti.gov/servlets/purl/1351809
+1955-05-15,12:00,1955-05-15,USA,Teapot,Zucchini,NTS Area 7,37.09478,-116.024575,tower,28,https://en.wikipedia.org/wiki/Operation_Teapot ; https://www.osti.gov/servlets/purl/1351809
+1955-07-29,02:00,1955-07-29,USSR,1955 Soviet tests,19 (Joe 15),"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,surface,1.3,https://en.wikipedia.org/wiki/1955_Soviet_nuclear_tests
+1955-08-02,03:00,1955-08-02,USSR,1955 Soviet tests,20 (Joe 16),"Ground Zero, Semipalatinsk, Kazakhstan",50.372,77.825,surface,12,https://en.wikipedia.org/wiki/1955_Soviet_nuclear_tests
+1955-08-05,,1955-08-05,USSR,1955 Soviet tests,21,"Ground Zero, Semipalatinsk, Kazakhstan",50.372,77.825,surface,1.2,https://en.wikipedia.org/wiki/1955_Soviet_nuclear_tests
+1955-09-21,05:00,1955-09-21,USSR,1955 Soviet tests,22 (Joe 17),"NZ Area A, Chyornaya Guba, Novaya Zemlya, Russia",70.703,54.6,underwater,3.5,https://en.wikipedia.org/wiki/1955_Soviet_nuclear_tests
+1955-09-21,,1955-09-21,USSR,1955 Soviet tests,unnumbered #1,"Ground Zero, Semipalatinsk, Kazakhstan",50.372,77.825,surface,0,https://en.wikipedia.org/wiki/1955_Soviet_nuclear_tests
+1955-11-01,22:10,1955-11-01,USA,Project 56,Project 56 No. 1,NTS Area 11a,36.98443,-115.96164,surface,0,https://en.wikipedia.org/wiki/Project_56_(nuclear_test) ; https://www.osti.gov/servlets/purl/1351809
+1955-11-03,21:15,1955-11-03,USA,Project 56,Project 56 No. 2,NTS Area 11b,36.980075,-115.959525,surface,0,https://en.wikipedia.org/wiki/Project_56_(nuclear_test) ; https://www.osti.gov/servlets/purl/1351809
+1955-11-05,19:55,1955-11-05,USA,Project 56,Project 56 No. 3,NTS Area 11c,36.975695,-115.957455,surface,0,https://en.wikipedia.org/wiki/Project_56_(nuclear_test) ; https://www.osti.gov/servlets/purl/1351809
+1955-11-06,04:50,1955-11-06,USSR,1955 Soviet tests,23 (Joe 18),"Ground Zero, Semipalatinsk, Kazakhstan ~",50.412434,77.774549,airdrop,250,https://en.wikipedia.org/wiki/1955_Soviet_nuclear_tests
+1955-11-22,,1955-11-22,USSR,1955 Soviet tests,24 Binarnaya (Binary)? (Joe 19),"Ground Zero, Semipalatinsk, Kazakhstan",50.42,77.78,airdrop,1600,https://en.wikipedia.org/wiki/1955_Soviet_nuclear_tests
+1956-01-18,21:30,1956-01-18,USA,Project 56,Project 56 No. 4,NTS Area 11d,36.97134,-115.95535,surface,0.01,https://en.wikipedia.org/wiki/Project_56_(nuclear_test) ; https://www.osti.gov/servlets/purl/1351809
+1956-02-02,,1956-02-02,USSR,1956 Soviet tests,25 Baykal (Joe 20),"Launch from Kapustin Yar, Astrakhan , elv: 0 +; Detonation over Kyzylorda, Kazakhstan",48.56956,45.90346,rocket,0.3,https://en.wikipedia.org/wiki/1956_Soviet_nuclear_tests
+1956-03-16,05:00,1956-03-16,USSR,1956 Soviet tests,26 (Joe 21),"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,surface,14,https://en.wikipedia.org/wiki/1956_Soviet_nuclear_tests
+1956-03-25,,1956-03-25,USSR,1956 Soviet tests,27 (Joe 22),"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,surface,5.5,https://en.wikipedia.org/wiki/1956_Soviet_nuclear_tests
+1956-05-04,18:25,1956-05-05,USA,Redwing,Lacrosse,"Runit (Yvonne), Enewetak Atoll",11.553878,162.34805,surface,40,https://en.wikipedia.org/wiki/Operation_Redwing ; https://www.osti.gov/servlets/purl/1351809
+1956-05-16,03:50,1956-05-16,UK,Mosaic,G1,"Trimouille Island, Montebello Islands, Western Australia",-20.38,115.55,tower,15,https://en.wikipedia.org/wiki/Operation_Mosaic
+1956-05-20,17:51,1956-05-21,USA,Redwing,Cherokee,"Namu (Charlie), Bikini Atoll",11.723,165.306,airdrop,3800,https://en.wikipedia.org/wiki/Operation_Redwing ; https://www.osti.gov/servlets/purl/1351809
+1956-05-27,17:56,1956-05-28,USA,Redwing,Zuni,"Eninmen (Tare), Bikini Atoll",11.503166,165.370537,surface,3500,https://en.wikipedia.org/wiki/Operation_Redwing ; https://www.osti.gov/servlets/purl/1351809
+1956-05-27,19:56,1956-05-28,USA,Redwing,Yuma,"Aomon (Sally), Enewetak Atoll",11.61873,162.314125,tower,0.19,https://en.wikipedia.org/wiki/Operation_Redwing ; https://www.osti.gov/servlets/purl/1351809
+1956-05-30,18:15,1956-05-31,USA,Redwing,Erie,"Runit (Yvonne), Enewetak Atoll",11.5401,162.35795,tower,14.9,https://en.wikipedia.org/wiki/Operation_Redwing ; https://www.osti.gov/servlets/purl/1351809
+1956-06-06,00:55,1956-06-06,USA,Redwing,Seminole,"Bokon (Irene), Enewetak Atoll",11.672427,162.210365,surface,13.7,https://en.wikipedia.org/wiki/Operation_Redwing ; https://www.osti.gov/servlets/purl/1351809
+1956-06-12,18:26,1956-06-13,USA,Redwing,Blackfoot,"Runit (Yvonne), Enewetak Atoll",11.5472,162.35205,tower,8,https://en.wikipedia.org/wiki/Operation_Redwing ; https://www.osti.gov/servlets/purl/1351809
+1956-06-12,18:26,1956-06-13,USA,Redwing,Flathead,"NE Lagoon, Bikini Atoll",11.6885,165.39,barge,365,https://en.wikipedia.org/wiki/Operation_Redwing ; https://www.osti.gov/servlets/purl/1351809
+1956-06-13,23:26,1956-06-14,USA,Redwing,Kickapoo,"Aomon (Sally), Enewetak Atoll",11.623857,162.31878,tower,1.5,https://en.wikipedia.org/wiki/Operation_Redwing ; https://www.osti.gov/servlets/purl/1351809
+1956-06-16,01:14,1956-06-16,USA,Redwing,Osage,"Runit (Yvonne), Enewetak Atoll",11.54015,162.3564,airdrop,1.7,https://en.wikipedia.org/wiki/Operation_Redwing ; https://www.osti.gov/servlets/purl/1351809
+1956-06-19,02:14,1956-06-19,UK,Mosaic,G2,"Alpha Island, Montebello Islands, Western Australia",-20.41,115.54,tower,60,https://en.wikipedia.org/wiki/Operation_Mosaic
+1956-06-21,21:56,1956-06-22,USA,Redwing,Inca,"Rujoru (Pearl), Enewetak Atoll",11.6293,162.285,tower,15.2,https://en.wikipedia.org/wiki/Operation_Redwing ; https://www.osti.gov/servlets/purl/1351809
+1956-06-25,18:06,1956-06-26,USA,Redwing,Dakota,"NE Lagoon, Bikini Atoll",11.679,165.3915,barge,1100,https://en.wikipedia.org/wiki/Operation_Redwing ; https://www.osti.gov/servlets/purl/1351809
+1956-07-02,18:06,1956-07-03,USA,Redwing,Mohawk,"Ebiriru (Ruby), Enewetak Atoll",11.627589,162.295691,tower,360,https://en.wikipedia.org/wiki/Operation_Redwing ; https://www.osti.gov/servlets/purl/1351809
+1956-07-08,18:06,1956-07-09,USA,Redwing,Apache,"Elugelab (Flora), Enewetak Atoll",11.6709,162.1996,barge,1900,https://en.wikipedia.org/wiki/Operation_Redwing ; https://www.osti.gov/servlets/purl/1351809
+1956-07-10,17:56,1956-07-11,USA,Redwing,Navajo,"NE Lagoon, Bikini Atoll",11.679,165.3915,barge,4500,https://en.wikipedia.org/wiki/Operation_Redwing ; https://www.osti.gov/servlets/purl/1351809
+1956-07-20,17:46,1956-07-21,USA,Redwing,Tewa,"Yurochi aka Irioj (Dog), Bikini Atoll",11.68,165.341,barge,5000,https://en.wikipedia.org/wiki/Operation_Redwing ; https://www.osti.gov/servlets/purl/1351809
+1956-07-21,18:16,1956-07-22,USA,Redwing,Huron,"Elugelab (Flora), Enewetak Atoll",11.677817,162.204974,barge,250,https://en.wikipedia.org/wiki/Operation_Redwing ; https://www.osti.gov/servlets/purl/1351809
+1956-08-24,00:15,1956-08-24,USSR,1956 Soviet tests,28 (Joe 23),"Ground Zero, Semipalatinsk, Kazakhstan",50.456,77.773,tower,27,https://en.wikipedia.org/wiki/1956_Soviet_nuclear_tests
+1956-08-30,,1956-08-30,USSR,1956 Soviet tests,29 (Joe 24),"Ground Zero, Semipalatinsk, Kazakhstan",50.42,77.78,airdrop,900,https://en.wikipedia.org/wiki/1956_Soviet_nuclear_tests
+1956-09-02,,1956-09-02,USSR,1956 Soviet tests,30 (Joe 25),"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,airdrop,51,https://en.wikipedia.org/wiki/1956_Soviet_nuclear_tests
+1956-09-10,,1956-09-10,USSR,1956 Soviet tests,31 (Joe 26),"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,airdrop,38,https://en.wikipedia.org/wiki/1956_Soviet_nuclear_tests
+1956-09-27,07:30,1956-09-27,UK,Buffalo,1/One Tree,"Maralinga Range, SA",-29.8688,131.6593,tower,15,https://en.wikipedia.org/wiki/British_nuclear_tests_at_Maralinga
+1956-10-04,07:00,1956-10-04,UK,Buffalo,2/Marcoo,"Maralinga Range, SA",-29.8818,131.6247,surface,1.5,https://en.wikipedia.org/wiki/British_nuclear_tests_at_Maralinga
+1956-10-11,05:57,1956-10-11,UK,Buffalo,3/Kite,"Maralinga Range, SA",-29.8892,131.6581,airdrop,3,https://en.wikipedia.org/wiki/British_nuclear_tests_at_Maralinga
+1956-10-21,14:35,1956-10-22,UK,Buffalo,4/Breakaway,"Maralinga Range, SA",-29.8931,131.6047,tower,10,https://en.wikipedia.org/wiki/British_nuclear_tests_at_Maralinga
+1956-11-17,,1956-11-17,USSR,1956 Soviet tests,32 (Joe 27),"Ground Zero, Semipalatinsk, Kazakhstan",50.42,77.78,airdrop,900,https://en.wikipedia.org/wiki/1956_Soviet_nuclear_tests
+1956-12-14,,1956-12-14,USSR,1956 Soviet tests,33 (Joe 28),"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,airdrop,40,https://en.wikipedia.org/wiki/1956_Soviet_nuclear_tests
+1957-01-19,,1957-01-19,USSR,1957 Soviet tests,34 ZUR-215 (Joe 29),"Launch from Kapustin Yar, Astrakhan, elv: 0 +; Detonation over Western Kazakhstan ~",48.57,45.9,rocket,10,https://en.wikipedia.org/wiki/1957_Soviet_nuclear_tests
+1957-03-08,,1957-03-08,USSR,1957 Soviet tests,35 (Joe 30),"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,airdrop,19,https://en.wikipedia.org/wiki/1957_Soviet_nuclear_tests
+1957-04-03,,1957-04-03,USSR,1957 Soviet tests,36 (Joe 31),"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,airdrop,42,https://en.wikipedia.org/wiki/1957_Soviet_nuclear_tests
+1957-04-06,,1957-04-06,USSR,1957 Soviet tests,37 (Joe 32),"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,airdrop,57,https://en.wikipedia.org/wiki/1957_Soviet_nuclear_tests
+1957-04-10,,1957-04-10,USSR,1957 Soviet tests,38 (Joe 33),"Ground Zero, Semipalatinsk, Kazakhstan",50.4,77.8,airdrop,680,https://en.wikipedia.org/wiki/1957_Soviet_nuclear_tests
+1957-04-12,,1957-04-12,USSR,1957 Soviet tests,39 (Joe 34),"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,airdrop,22,https://en.wikipedia.org/wiki/1957_Soviet_nuclear_tests
+1957-04-16,,1957-04-16,USSR,1957 Soviet tests,40 (Joe 35),"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,airdrop,320,https://en.wikipedia.org/wiki/1957_Soviet_nuclear_tests
+1957-04-24,14:27,1957-04-24,USA,Project 57,Project 57 No. 1,NTS Area 13,37.319302,-115.906141,surface,0,https://en.wikipedia.org/wiki/Project_57 ; https://www.osti.gov/servlets/purl/1351809
+1957-05-15,19:37,1957-05-15,UK,Grapple,Grapple 1,"Malden Island, Kiribati",-4.05,-154.9,airdrop,300,https://en.wikipedia.org/wiki/Operation_Grapple
+1957-05-28,11:55,1957-05-28,USA,Plumbbob,Boltzmann,NTS Area 7c,37.094825,-116.0245,tower,12,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-05-31,19:41,1957-05-31,UK,Grapple,Grapple 2,"Malden Island, Kiribati",-4.05,-154.9,airdrop,720,https://en.wikipedia.org/wiki/Operation_Grapple
+1957-06-02,11:55,1957-06-02,USA,Plumbbob,Franklin,NTS Area T3,37.095488,-116.103616,tower,0.14,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-06-05,11:45,1957-06-05,USA,Plumbbob,Lassen,NTS Area B9a ~,37.134742,-116.041648,balloon,0.6,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-06-18,11:45,1957-06-18,USA,Plumbbob,Wilson,NTS Area B9a ~,37.134742,-116.041648,balloon,10,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-06-19,19:40,1957-06-19,UK,Grapple,Grapple 3,"Malden Island, Kiribati",-4.05,-154.9,airdrop,200,https://en.wikipedia.org/wiki/Operation_Grapple
+1957-06-24,13:30,1957-06-24,USA,Plumbbob,Priscilla,NTS Area 5,36.797923,-115.929776,balloon,37,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-07-01,17:30,1957-07-01,USA,Plumbbob,Coulomb-A,NTS Area S3h,37.0412,-116.02688,surface,0,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-07-05,11:40,1957-07-05,USA,Plumbbob,Hood,NTS Area B9a ~,37.134742,-116.041648,balloon,74,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-07-15,11:30,1957-07-15,USA,Plumbbob,Diablo,NTS Area T2b,37.1502,-116.109485,tower,17,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-07-19,14:00,1957-07-19,USA,Plumbbob,John,"Launch from NTS, Areas 1–4, 6–10, Yucca Flat: 10 , elv: 1220 +; Detonation over NTS",37.16035,-116.053805,rocket,2,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-07-24,11:50,1957-07-24,USA,Plumbbob,Kepler,NTS Area 4,37.095488,-116.103616,tower,10,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-07-25,13:30,1957-07-25,USA,Plumbbob,Owens,NTS Area B9b ~,37.134742,-116.041648,balloon,9.7,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-07-26,08:00,1957-07-26,USA,Plumbbob,Pascal-A,NTS Area U3j,37.051722,-116.034289,underground,0.055,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-08-07,12:25,1957-08-07,USA,Plumbbob,Stokes,NTS Area B7b ~,37.08654,-116.024805,balloon,19,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-08-10,00:59,1957-08-09,USA,Plumbbob,Saturn,NTS Area U12c.02,37.193818,-116.200738,underground,0.00005,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-08-18,12:00,1957-08-18,USA,Plumbbob,Shasta,NTS Area 2a,37.12788,-116.10728,tower,17,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-08-22,06:30,1957-08-22,USSR,1957 Soviet tests,41 (Joe 36),"Ground Zero, Semipalatinsk, Kazakhstan",50.4,77.8,airdrop,520,https://en.wikipedia.org/wiki/1957_Soviet_nuclear_tests
+1957-08-23,12:00,1957-08-23,USA,Plumbbob,Doppler,NTS Area B7b ~,37.08654,-116.024805,balloon,11,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-08-26,,1957-08-26,USSR,1957 Soviet tests,42,"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,airdrop,0.1,https://en.wikipedia.org/wiki/1957_Soviet_nuclear_tests
+1957-08-27,22:35,1957-08-27,USA,Plumbbob,Pascal-B,NTS Area U3d,37.049,-116.03481,underground,0.3,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-08-30,12:40,1957-08-30,USA,Plumbbob,Franklin Prime,NTS Area B7b ~,37.08654,-116.024805,balloon,4.7,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-08-31,12:30,1957-08-31,USA,Plumbbob,Smoky,NTS Area T2c,37.1872,-116.06867,tower,44,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-09-02,12:40,1957-09-02,USA,Plumbbob,Galileo,NTS Area T1,37.05304,-116.103504,tower,11,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-09-06,12:45,1957-09-06,USA,Plumbbob,Wheeler,NTS Area B9a ~,37.134742,-116.041648,balloon,0.197,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-09-06,20:05,1957-09-06,USA,Plumbbob,Coulomb-B,NTS Area S3g,37.0429,-116.0271,surface,0.3,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-09-07,08:00,1957-09-07,USSR,1957 Soviet tests,43 (Joe 37),"NZ Area A, Chyornaya Guba, Novaya Zemlya, Russia",70.7,54.6,tower,32,https://en.wikipedia.org/wiki/1957_Soviet_nuclear_tests
+1957-09-08,13:00,1957-09-08,USA,Plumbbob,Laplace,NTS Area B7b ~,37.08654,-116.024805,balloon,1,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-09-13,,1957-09-13,USSR,1957 Soviet tests,44 (Joe 38),"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,airdrop,5.9,https://en.wikipedia.org/wiki/1957_Soviet_nuclear_tests
+1957-09-14,05:05,1957-09-14,UK,Antler,1/Tadje,"Maralinga Range, SA",-29.8898,131.6467,tower,0.93,https://en.wikipedia.org/wiki/British_nuclear_tests_at_Maralinga
+1957-09-14,16:45,1957-09-14,USA,Plumbbob,Fizeau,NTS Area T3b,37.03343,-116.032243,tower,11,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-09-16,12:50,1957-09-16,USA,Plumbbob,Newton,NTS Area B7a ~,37.08654,-116.024805,balloon,12,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-09-19,16:59,1957-09-19,USA,Plumbbob,Rainier,NTS Area U12b,37.195732,-116.204029,underground,1.7,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-09-23,12:30,1957-09-23,USA,Plumbbob,Whitney,NTS Area T2,37.138372,-116.118258,tower,19,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-09-24,09:00,1957-09-24,USSR,1957 Soviet tests,45 (Joe 39),"NZ Area C, Sukhoy Nos, Novaya Zemlya, Russia",73.75,54.5,airdrop,1600,https://en.wikipedia.org/wiki/1957_Soviet_nuclear_tests
+1957-09-25,00:30,1957-09-25,UK,Antler,2/Biak,"Maralinga Range, SA",-29.8926,131.6172,tower,6,https://en.wikipedia.org/wiki/British_nuclear_tests_at_Maralinga
+1957-09-26,05:00,1957-09-26,USSR,1957 Soviet tests,46 (Joe 40),"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,airdrop,13,https://en.wikipedia.org/wiki/1957_Soviet_nuclear_tests
+1957-09-28,13:00,1957-09-28,USA,Plumbbob,Charleston,NTS Area B9a ~,37.134742,-116.041648,balloon,12,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-10-06,09:00,1957-10-06,USSR,1957 Soviet tests,47 (Joe 41),"NZ Area C, Sukhoy Nos, Novaya Zemlya, Russia",73.75,54.5,airdrop,2900,https://en.wikipedia.org/wiki/1957_Soviet_nuclear_tests
+1957-10-07,13:00,1957-10-07,USA,Plumbbob,Morgan,NTS Area B9a ~,37.134742,-116.041648,balloon,8,https://en.wikipedia.org/wiki/Operation_Plumbbob ; https://www.osti.gov/servlets/purl/1351809
+1957-10-09,06:45,1957-10-09,UK,Antler,3/Taranaki,"Maralinga Range, SA",-29.8948,131.5916,balloon,26.6,https://en.wikipedia.org/wiki/British_nuclear_tests_at_Maralinga
+1957-10-10,06:54,1957-10-10,USSR,1957 Soviet tests,48 (Joe 42),"NZ Area A, Chyornaya Guba, Novaya Zemlya, Russia",70.7,54.6,underwater,6,https://en.wikipedia.org/wiki/1957_Soviet_nuclear_tests
+1957-11-08,17:47,1957-11-08,UK,Grapple X,Grapple X,"Kiritimati (Christmas Island), Kiribati",1.67851,-157.23303,airdrop,1800,https://en.wikipedia.org/wiki/Operation_Grapple
+1957-12-06,22:15,1957-12-06,USA,Project 58/58A,Pascal-C,NTS Area U3e,37.049895,-116.031734,underground,0.01,https://en.wikipedia.org/wiki/Project_58/58A ; https://www.osti.gov/servlets/purl/1351809
+1957-12-09,20:00,1957-12-09,USA,Project 58/58A,Coulomb-C,NTS Area S3i,37.0482,-116.0252,surface,0.5,https://en.wikipedia.org/wiki/Project_58/58A ; https://www.osti.gov/servlets/purl/1351809
+1957-12-28,,1957-12-28,USSR,1957 Soviet tests,49 (Joe 43),"Ground Zero, Semipalatinsk, Kazakhstan ~",50.4,77.8,airdrop,12,https://en.wikipedia.org/wiki/1957_Soviet_nuclear_tests

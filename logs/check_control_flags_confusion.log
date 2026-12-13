@@ -1,0 +1,9 @@
+confusion ctrl_listed umbra both 367 ours_only 0 theirs_only 27
+confusion ctrl_listed penumbra both 394 ours_only 31 theirs_only 0
+confusion ctrl_listed cylinder both 394 ours_only 0 theirs_only 0
+confusion start umbra both 330 ours_only 0 theirs_only 64
+confusion start penumbra both 366 ours_only 9 theirs_only 28
+confusion start cylinder both 348 ours_only 0 theirs_only 46
+confusion mid umbra both 366 ours_only 0 theirs_only 28
+confusion mid penumbra both 394 ours_only 41 theirs_only 0
+confusion mid cylinder both 386 ours_only 9 theirs_only 8

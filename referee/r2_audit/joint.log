@@ -1,0 +1,8 @@
+nice: setpriority: Operation not permitted
+C1a g 0.0 {'mean_R1': 0.9966093545608719, 'sd_R1': 0.06818438172381946, 'det_rate': 0.09, 'expected_R1_approx': 1.0}
+C1a g 0.1 {'mean_R1': 0.9335947508831464, 'sd_R1': 0.06602901965505337, 'det_rate': 0.255, 'expected_R1_approx': 0.9}
+C1a g 0.2 {'mean_R1': 0.8621071366802334, 'sd_R1': 0.06206496048778482, 'det_rate': 0.65, 'expected_R1_approx': 0.8}
+[[ 18  11  17]
+ [ 51  29  49]
+ [130 100 131]
+ [189 168 187]]

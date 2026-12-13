@@ -1,0 +1,7 @@
+{
+ "C2a_detection_rate": 0.74,
+ "C2a_mean_RR": 1.4675104338047533,
+ "C2b_fp_rate": 0.0475,
+ "pass_C2a": false,
+ "pass_C2b": true
+}

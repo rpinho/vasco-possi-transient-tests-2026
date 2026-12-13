@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+title: "Do the POSS-I plate transients avoid Earth's shadow, follow nuclear tests, or line up? Tests of three VASCO claims"
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+license: CC-BY-4.0
+date-released: 2026-12-13
+doi: "10.5281/zenodo.25160788"
+repository-code: "https://github.com/rpinho/vasco-possi-transient-tests-2026"
+keywords: [POSS-I, VASCO, plate transients, Earth shadow, nuclear tests, technosignatures, null result]

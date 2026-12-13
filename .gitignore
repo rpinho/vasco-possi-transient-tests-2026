@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+results/sealed/
+data/raw/dss_grid/
+README.md.cuts
+crosscheck/RESULTS_rerun.md
+zenodo_state.json

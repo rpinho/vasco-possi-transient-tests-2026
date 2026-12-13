@@ -1,0 +1,131 @@
+{
+ "universe_plates": 644,
+ "observing_days": 313,
+ "catalog_plates_not_in_universe": [],
+ "plates_with_zero_transients": 9,
+ "total_transients_in_universe": 107875,
+ "n_test_dates": 170,
+ "S2a_primary": {
+  "stat": "mean",
+  "window": "[-1,+1]",
+  "RR": 1.0840686553569394,
+  "n_days": 313,
+  "n_plates": 644,
+  "n_days_in_window": 52,
+  "n_plates_in_window": 112,
+  "p_shift": 0.6393782383419689,
+  "null_shift_median": 0.9883162598797274,
+  "n_shift": 2894,
+  "null_shift_q": [
+   0.7012753209898904,
+   1.4097474062957405
+  ],
+  "p_lunar": 0.5959595959595959,
+  "null_lunar_median": 0.9911302970621116,
+  "n_lunar": 98,
+  "null_lunar_q": [
+   0.7150802263530434,
+   1.3610175641478728
+  ],
+  "p_year": 0.6666666666666666,
+  "null_year_median": 1.0611712745027688,
+  "n_year": 14,
+  "null_year_q": [
+   0.835372597614465,
+   1.4033366997222938
+  ],
+  "p_block": 0.5222477752224778
+ },
+ "S2a_any": {
+  "stat": "any",
+  "window": "[-1,+1]",
+  "RR": 1.0116279069767442,
+  "n_days": 313,
+  "n_plates": 644,
+  "n_days_in_window": 52,
+  "n_plates_in_window": 112,
+  "p_shift": 0.4936096718480138,
+  "null_shift_median": 1.011070110701107,
+  "n_shift": 2894,
+  "null_shift_q": [
+   0.9521931060392599,
+   1.0121951219512195
+  ],
+  "p_lunar": 0.43434343434343436,
+  "null_lunar_median": 1.0111524163568772,
+  "n_lunar": 98,
+  "null_lunar_q": [
+   0.9566016162034279,
+   1.0120918763968516
+  ],
+  "p_year": 0.4666666666666667,
+  "null_year_median": 1.0114286128929266,
+  "n_year": 14,
+  "null_year_q": [
+   0.9725004548936493,
+   1.0120190775213564
+  ],
+  "p_block": 0.31284357821089454
+ },
+ "S2a_median_split": {
+  "stat": "median",
+  "window": "[-1,+1]",
+  "RR": 1.114423076923077,
+  "n_days": 313,
+  "n_plates": 644,
+  "n_days_in_window": 52,
+  "n_plates_in_window": 112,
+  "p_shift": 0.5378238341968912,
+  "null_shift_median": 1.0035587188612098,
+  "n_shift": 2894,
+  "null_shift_q": [
+   0.6785776719581537,
+   1.3358909940764154
+  ],
+  "p_lunar": 0.5555555555555556,
+  "null_lunar_median": 1.0173565900257548,
+  "n_lunar": 98,
+  "null_lunar_q": [
+   0.6944726051936679,
+   1.344591169321751
+  ],
+  "p_year": 0.4666666666666667,
+  "null_year_median": 1.0976976408628838,
+  "n_year": 14,
+  "null_year_q": [
+   0.9608080789670612,
+   1.3452867069766974
+  ],
+  "p_block": 0.6306846576711644
+ },
+ "S2b_replication": {
+  "window": "[-1,+1]",
+  "n_days": 2718,
+  "days_in_window": 350,
+  "transient_days_in_window": 52,
+  "days_out": 2368,
+  "transient_days_out": 257,
+  "RR_any": 1.3689382990550307,
+  "fisher_p": 0.03046296434191353,
+  "p_shift": 0.19210526315789472,
+  "RR_observing_schedule_alone": 1.3531428571428572,
+  "fisher_p_schedule": 0.038585471756922285,
+  "p_shift_schedule": 0.18233082706766918,
+  "observing_days": 312
+ },
+ "S2b_replication_dayafter": {
+  "window": "[+1,+1]",
+  "n_days": 2718,
+  "days_in_window": 125,
+  "transient_days_in_window": 22,
+  "days_out": 2593,
+  "transient_days_out": 287,
+  "RR_any": 1.5901324041811846,
+  "fisher_p": 0.030158058516076582,
+  "p_shift": 0.13082706766917293,
+  "RR_observing_schedule_alone": 1.5736827586206894,
+  "fisher_p_schedule": 0.042576998363477975,
+  "p_shift_schedule": 0.12669172932330827,
+  "observing_days": 312
+ }
+}

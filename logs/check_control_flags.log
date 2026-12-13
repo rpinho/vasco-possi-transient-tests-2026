@@ -1,0 +1,24 @@
+('ctrl_listed', 'penumbra') agree 0.9995 n 63500 ours_in 425 theirs_in 394
+('ctrl_listed', 'umbra') agree 0.9996 n 63500 ours_in 367 theirs_in 394
+('ctrl_listed', 'umbra_geocentric_obs') agree 0.9954 n 63500 ours_in 424 theirs_in 394
+('mid', 'penumbra') agree 0.9994 n 63500 ours_in 435 theirs_in 394
+('mid', 'umbra') agree 0.9996 n 63500 ours_in 366 theirs_in 394
+('mid', 'umbra_geocentric_obs') agree 0.9954 n 63500 ours_in 424 theirs_in 394
+('start', 'penumbra') agree 0.9994 n 63500 ours_in 375 theirs_in 394
+('start', 'umbra') agree 0.9990 n 63500 ours_in 330 theirs_in 394
+('start', 'umbra_geocentric_obs') agree 0.9953 n 63500 ours_in 426 theirs_in 394
+antisolar-dist residual ctrl_listed median 0.709  p5 -3.304  p95 4.869
+antisolar-dist residual ctrl_listed_topo median 6.858  p5 2.706  p95 11.410
+antisolar-dist residual start median 0.706  p5 -3.305  p95 4.869
+antisolar-dist residual start_topo median 6.894  p5 2.625  p95 11.449
+antisolar-dist residual mid median 0.710  p5 -3.304  p95 4.869
+antisolar-dist residual mid_topo median 6.864  p5 2.669  p95 11.419
+confusion ctrl_listed umbra both 367 ours_only 0 theirs_only 27
+confusion ctrl_listed penumbra both 394 ours_only 31 theirs_only 0
+confusion ctrl_listed cylinder both 394 ours_only 0 theirs_only 0
+confusion start umbra both 330 ours_only 0 theirs_only 64
+confusion start penumbra both 366 ours_only 9 theirs_only 28
+confusion start cylinder both 348 ours_only 0 theirs_only 46
+confusion mid umbra both 366 ours_only 0 theirs_only 28
+confusion mid penumbra both 394 ours_only 41 theirs_only 0
+confusion mid cylinder both 386 ours_only 9 theirs_only 8
