@@ -1,3 +1,9 @@
+8edfe98 2026-12-14 15:19:00 -0500 v1.1 DOI (reserved) and concept DOI badge
+
+ .gitignore      | 2 ++
+ LAUNCH_FACTS.md | 2 +-
+ README.md       | 4 +++-
+ 3 files changed, 6 insertions(+), 2 deletions(-)
 5591382 2026-12-14 15:17:31 -0500 v1.1: referee round 3 (ACCEPT) and its non-fatal fixes; A5 erratum; scrub local paths from logs
 
  CITATION.cff                                       |   2 +-

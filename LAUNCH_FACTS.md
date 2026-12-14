@@ -3,7 +3,7 @@
 Facts any announcement may use. Nothing else. Lane rule: nothing posted on X from this lane.
 
 - Repo: https://github.com/rpinho/vasco-possi-transient-tests-2026
-- DOI: 10.5281/zenodo.25160788 (https://doi.org/10.5281/zenodo.25160788)
+- DOI: v1.1 10.5281/zenodo.25210629; v1.0 10.5281/zenodo.25160788; all versions 10.5281/zenodo.25160787
 - What: tests of three VASCO claims about 1949–1957 POSS-I plate transients, on the public SVO catalog (107,875
   transients, 635 plates), with a written plan (FREEZE.md) and listed deviations (A1–A5).
 - Version 1.1 (2026-12-14) corrects the plate dates to UT: v1.0 used the DSS header dates, one day early on 473 of 635

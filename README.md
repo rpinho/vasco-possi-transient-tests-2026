@@ -1,6 +1,8 @@
 # Do the 1950s Palomar plate transients avoid Earth's shadow, follow nuclear tests, or line up? Tests of three VASCO claims
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25160788.svg)](https://doi.org/10.5281/zenodo.25160788)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25160787.svg)](https://doi.org/10.5281/zenodo.25160787)
+
+All versions: 10.5281/zenodo.25160787. v1.1 (this version): [10.5281/zenodo.25210629](https://doi.org/10.5281/zenodo.25210629). v1.0: [10.5281/zenodo.25160788](https://doi.org/10.5281/zenodo.25160788).
 
 > **Correction (v1.1, 2026-12-14).** Version 1.0 used the plate dates as the DSS headers give them. On most plates
 > that is the local date the night began, not the UT date, so our dates were one day early on 473 of 635 plates. Ryan
