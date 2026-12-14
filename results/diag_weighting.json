@@ -1,37 +1,37 @@
 {
  "ctrl/cylinder": {
-  "O": 435,
+  "O": 314,
   "N": 107875,
-  "frac_obs": 0.004032444959443801,
+  "frac_obs": 0.002910776361529548,
   "ctrl_frac_unweighted": 0.006204724409448819,
   "E_unweighted": 669.3346456692914,
   "E_weighted": 453.67,
-  "ratio_unweighted": 0.649899124174318,
-  "ratio_weighted": 0.9588467388189653,
+  "ratio_unweighted": 0.4691225861855997,
+  "ratio_weighted": 0.6921330482509312,
   "shadow_plates": [
    {
     "reg": "XE356",
     "n": 102,
     "ctrl_frac": 0.12,
-    "O": 36
+    "O": 16
    },
    {
     "reg": "XE369",
     "n": 94,
     "ctrl_frac": 0.53,
-    "O": 50
+    "O": 45
    },
    {
     "reg": "XE413",
     "n": 158,
     "ctrl_frac": 0.21,
-    "O": 33
+    "O": 0
    },
    {
     "reg": "XE415",
     "n": 336,
     "ctrl_frac": 0.65,
-    "O": 177
+    "O": 122
    },
    {
     "reg": "XE422",
@@ -43,13 +43,7 @@
     "reg": "XE472",
     "n": 13,
     "ctrl_frac": 0.87,
-    "O": 7
-   },
-   {
-    "reg": "XE475",
-    "n": 473,
-    "ctrl_frac": 0.0,
-    "O": 7
+    "O": 6
    },
    {
     "reg": "XE532",
@@ -57,131 +51,156 @@
     "ctrl_frac": 0.56,
     "O": 3
    }
-  ]
+  ],
+  "note": "A5: mixed dates. The expectation uses the archive in_earth_shadow flags, computed at the DSS dates; the observed count uses UT dates. Not comparable; not quoted."
  },
  "ctrl/umbra": {
-  "O": 382,
+  "O": 294,
   "N": 107875,
-  "frac_obs": 0.003541135573580533,
-  "ctrl_frac_unweighted": 0.005779527559055118,
-  "E_unweighted": 623.4665354330708,
-  "E_weighted": 420.86,
-  "ratio_unweighted": 0.6127032940663866,
-  "ratio_weighted": 0.9076652568550111,
-  "shadow_plates": [
-   {
-    "reg": "XE356",
-    "n": 102,
-    "ctrl_frac": 0.07,
-    "O": 33
-   },
-   {
-    "reg": "XE369",
-    "n": 94,
-    "ctrl_frac": 0.45,
-    "O": 44
-   },
-   {
-    "reg": "XE413",
-    "n": 158,
-    "ctrl_frac": 0.15,
-    "O": 23
-   },
-   {
-    "reg": "XE415",
-    "n": 336,
-    "ctrl_frac": 0.62,
-    "O": 151
-   },
-   {
-    "reg": "XE422",
-    "n": 122,
-    "ctrl_frac": 1.0,
-    "O": 122
-   },
-   {
-    "reg": "XE472",
-    "n": 13,
-    "ctrl_frac": 0.84,
-    "O": 6
-   },
-   {
-    "reg": "XE532",
-    "n": 12,
-    "ctrl_frac": 0.54,
-    "O": 3
-   }
-  ]
- },
- "start/cylinder": {
-  "O": 349,
-  "N": 107875,
-  "frac_obs": 0.003235225955967555,
-  "ctrl_frac_unweighted": 0.005480314960629921,
-  "E_unweighted": 591.1889763779527,
-  "E_weighted": 398.75,
-  "ratio_unweighted": 0.5903357707009763,
-  "ratio_weighted": 0.8752351097178683,
-  "shadow_plates": [
-   {
-    "reg": "XE356",
-    "n": 102,
-    "ctrl_frac": 0.03,
-    "O": 15
-   },
-   {
-    "reg": "XE369",
-    "n": 94,
-    "ctrl_frac": 0.52,
-    "O": 50
-   },
-   {
-    "reg": "XE415",
-    "n": 336,
-    "ctrl_frac": 0.62,
-    "O": 149
-   },
-   {
-    "reg": "XE422",
-    "n": 122,
-    "ctrl_frac": 1.0,
-    "O": 122
-   },
-   {
-    "reg": "XE472",
-    "n": 13,
-    "ctrl_frac": 0.77,
-    "O": 6
-   },
-   {
-    "reg": "XE475",
-    "n": 473,
-    "ctrl_frac": 0.0,
-    "O": 4
-   },
-   {
-    "reg": "XE532",
-    "n": 12,
-    "ctrl_frac": 0.54,
-    "O": 3
-   }
-  ]
- },
- "start/umbra": {
-  "O": 322,
-  "N": 107875,
-  "frac_obs": 0.002984936268829664,
-  "ctrl_frac_unweighted": 0.0051968503937007875,
-  "E_unweighted": 560.6102362204724,
-  "E_weighted": 380.83,
-  "ratio_unweighted": 0.574374100214193,
-  "ratio_weighted": 0.8455216238216527,
+  "frac_obs": 0.0027253765932792585,
+  "ctrl_frac_unweighted": 0.004582677165354331,
+  "E_unweighted": 494.3562992125984,
+  "E_weighted": 333.86,
+  "ratio_unweighted": 0.594712761763687,
+  "ratio_weighted": 0.8806086383514048,
   "shadow_plates": [
    {
     "reg": "XE356",
     "n": 102,
     "ctrl_frac": 0.0,
     "O": 10
+   },
+   {
+    "reg": "XE369",
+    "n": 94,
+    "ctrl_frac": 0.36,
+    "O": 40
+   },
+   {
+    "reg": "XE415",
+    "n": 336,
+    "ctrl_frac": 0.49,
+    "O": 113
+   },
+   {
+    "reg": "XE422",
+    "n": 122,
+    "ctrl_frac": 1.0,
+    "O": 122
+   },
+   {
+    "reg": "XE472",
+    "n": 13,
+    "ctrl_frac": 0.66,
+    "O": 6
+   },
+   {
+    "reg": "XE532",
+    "n": 12,
+    "ctrl_frac": 0.4,
+    "O": 3
+   }
+  ]
+ },
+ "start/cylinder": {
+  "O": 286,
+  "N": 107875,
+  "frac_obs": 0.0026512166859791425,
+  "ctrl_frac_unweighted": 0.004566929133858267,
+  "E_unweighted": 492.65748031496065,
+  "E_weighted": 336.13,
+  "ratio_unweighted": 0.5805250329643984,
+  "ratio_weighted": 0.8508612739118794,
+  "shadow_plates": [
+   {
+    "reg": "XE369",
+    "n": 94,
+    "ctrl_frac": 0.39,
+    "O": 43
+   },
+   {
+    "reg": "XE415",
+    "n": 336,
+    "ctrl_frac": 0.49,
+    "O": 112
+   },
+   {
+    "reg": "XE422",
+    "n": 122,
+    "ctrl_frac": 1.0,
+    "O": 122
+   },
+   {
+    "reg": "XE472",
+    "n": 13,
+    "ctrl_frac": 0.59,
+    "O": 6
+   },
+   {
+    "reg": "XE532",
+    "n": 12,
+    "ctrl_frac": 0.43,
+    "O": 3
+   }
+  ]
+ },
+ "start/umbra": {
+  "O": 264,
+  "N": 107875,
+  "frac_obs": 0.002447276940903824,
+  "ctrl_frac_unweighted": 0.004236220472440945,
+  "E_unweighted": 456.98228346456693,
+  "E_weighted": 314.87,
+  "ratio_unweighted": 0.5777029209940253,
+  "ratio_weighted": 0.8384412614729888,
+  "shadow_plates": [
+   {
+    "reg": "XE369",
+    "n": 94,
+    "ctrl_frac": 0.36,
+    "O": 38
+   },
+   {
+    "reg": "XE415",
+    "n": 336,
+    "ctrl_frac": 0.44,
+    "O": 95
+   },
+   {
+    "reg": "XE422",
+    "n": 122,
+    "ctrl_frac": 1.0,
+    "O": 122
+   },
+   {
+    "reg": "XE472",
+    "n": 13,
+    "ctrl_frac": 0.51,
+    "O": 6
+   },
+   {
+    "reg": "XE532",
+    "n": 12,
+    "ctrl_frac": 0.38,
+    "O": 3
+   }
+  ]
+ },
+ "mid/cylinder": {
+  "O": 329,
+  "N": 107875,
+  "frac_obs": 0.003049826187717265,
+  "ctrl_frac_unweighted": 0.00521259842519685,
+  "E_unweighted": 562.3090551181101,
+  "E_weighted": 383.64,
+  "ratio_unweighted": 0.5850875012690223,
+  "ratio_weighted": 0.8575748097174435,
+  "shadow_plates": [
+   {
+    "reg": "XE356",
+    "n": 102,
+    "ctrl_frac": 0.03,
+    "O": 15
    },
    {
     "reg": "XE369",
@@ -193,7 +212,7 @@
     "reg": "XE415",
     "n": 336,
     "ctrl_frac": 0.6,
-    "O": 137
+    "O": 139
    },
    {
     "reg": "XE422",
@@ -204,110 +223,44 @@
    {
     "reg": "XE472",
     "n": 13,
-    "ctrl_frac": 0.75,
+    "ctrl_frac": 0.74,
     "O": 6
    },
    {
     "reg": "XE532",
     "n": 12,
-    "ctrl_frac": 0.51,
-    "O": 3
-   }
-  ]
- },
- "mid/cylinder": {
-  "O": 466,
-  "N": 107875,
-  "frac_obs": 0.00431981460023175,
-  "ctrl_frac_unweighted": 0.0062204724409448825,
-  "E_unweighted": 671.0334645669292,
-  "E_weighted": 470.37,
-  "ratio_unweighted": 0.6944512078853572,
-  "ratio_weighted": 0.9907094415034973,
-  "shadow_plates": [
-   {
-    "reg": "XE356",
-    "n": 102,
-    "ctrl_frac": 0.11,
-    "O": 33
-   },
-   {
-    "reg": "XE369",
-    "n": 94,
-    "ctrl_frac": 0.54,
-    "O": 46
-   },
-   {
-    "reg": "XE413",
-    "n": 158,
-    "ctrl_frac": 0.15,
-    "O": 22
-   },
-   {
-    "reg": "XE415",
-    "n": 336,
-    "ctrl_frac": 0.7,
-    "O": 206
-   },
-   {
-    "reg": "XE422",
-    "n": 122,
-    "ctrl_frac": 1.0,
-    "O": 122
-   },
-   {
-    "reg": "XE472",
-    "n": 13,
-    "ctrl_frac": 0.87,
-    "O": 7
-   },
-   {
-    "reg": "XE475",
-    "n": 473,
-    "ctrl_frac": 0.02,
-    "O": 27
-   },
-   {
-    "reg": "XE532",
-    "n": 12,
-    "ctrl_frac": 0.56,
+    "ctrl_frac": 0.5,
     "O": 3
    }
   ]
  },
  "mid/umbra": {
-  "O": 423,
+  "O": 307,
   "N": 107875,
-  "frac_obs": 0.003921205098493627,
-  "ctrl_frac_unweighted": 0.005763779527559056,
-  "E_unweighted": 621.7677165354331,
-  "E_weighted": 422.70000000000005,
-  "ratio_unweighted": 0.6803183709135117,
-  "ratio_weighted": 1.0007097232079487,
+  "frac_obs": 0.0028458864426419467,
+  "ctrl_frac_unweighted": 0.004803149606299213,
+  "E_unweighted": 518.1397637795276,
+  "E_weighted": 363.93999999999994,
+  "ratio_unweighted": 0.5925042265828315,
+  "ratio_weighted": 0.8435456393911086,
   "shadow_plates": [
    {
     "reg": "XE356",
     "n": 102,
-    "ctrl_frac": 0.07,
-    "O": 33
+    "ctrl_frac": 0.0,
+    "O": 8
    },
    {
     "reg": "XE369",
     "n": 94,
-    "ctrl_frac": 0.48,
-    "O": 45
-   },
-   {
-    "reg": "XE413",
-    "n": 158,
-    "ctrl_frac": 0.08,
-    "O": 16
+    "ctrl_frac": 0.39,
+    "O": 42
    },
    {
     "reg": "XE415",
     "n": 336,
-    "ctrl_frac": 0.65,
-    "O": 183
+    "ctrl_frac": 0.57,
+    "O": 126
    },
    {
     "reg": "XE422",
@@ -318,19 +271,13 @@
    {
     "reg": "XE472",
     "n": 13,
-    "ctrl_frac": 0.84,
+    "ctrl_frac": 0.68,
     "O": 6
-   },
-   {
-    "reg": "XE475",
-    "n": 473,
-    "ctrl_frac": 0.0,
-    "O": 15
    },
    {
     "reg": "XE532",
     "n": 12,
-    "ctrl_frac": 0.54,
+    "ctrl_frac": 0.41,
     "O": 3
    }
   ]

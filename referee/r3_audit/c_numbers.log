@@ -1,0 +1,130 @@
+==================== v1.1
+H1 O 307 null 333.37 R1 0.921 lo 0.806 hi 1.066 p_exact 0.278 R2 0.934 R3 0.844 nrel 10
+plates with shadow area (f_unif>0): 6 with O>0: 6 changing (var>0): 5
+variance shares: [['XE415', 336, 126, 153.625, 0.924], ['XE369', 94, 42, 43.0, 0.057], ['XE356', 102, 8, 2.375, 0.008], ['XE532', 12, 3, 5.25, 0.006]]
+effective plates 1/sum s^2 = 1.17
+C1 keys ['C1a', 'C1a_glint_image_shadow_prob', 'C1b', 'C1c'] {'C1b': {'fp_rate_005': 0.055, 'fp_rate_two_sided': None, 'n': 400, 'p_quantiles': [0.04855144855144858, 0.2305194805194805, 0.4905094905094905, 0.7412587412587412, 0.942057942057942]}, 'C1c': {'-20': {'mean_R1': 0.7935756674683094, 'det_rate': 0.74}, '0': {'mean_R1': 0.7685086849590871, 'det_rate': 0.94}, '20': {'mean_R1': 0.8320100393099655, 'det_rate': 0.66}}}
+LOO R1 min XE422 0.875 max XE415 1.007
+mixed rows 4 spatial-cut rows in old file 72
+cells 348 sig 4 by alt {8629: 2, 18629: 2} min p 0.0165
+    alt_km   r_km     model clock  cut      R1       p
+26    8629  15000     umbra   end  all  0.9803  0.0165
+34    8629  15000  penumbra   end  all  0.9829  0.0450
+54   18629  25000  cylinder   end  all  0.9269  0.0500
+58   18629  25000  penumbra   end  all  0.9159  0.0480
+GEO cells 120 sig 0 R1 range 0.824-1.003
+excess two-sided 0
+H2 plates 644 nights 320 RR 1.071 p 0.69 lunar 0.73 year 0.73 block 0.44 inwin 47 (96)
+S2a_any 1.011 0.64
+S2a_median_split 1.004 0.99
+S2b_replication {'window': '[-1,+1]', 'n_days': 2717, 'days_in_window': 350, 'transient_days_in_window': 47, 'days_out': 2367, 'transient_days_out': 269, 'RR_any': 1.182, 'fisher_p': 0.283, 'p_shift': 0.474, 'RR_observing_schedule_alone': 1.169, 'fisher_p_schedule': 0.287, 'p_shift_schedule': 0.468, 'observing_days': 319}
+S2b_replication_dayafter {'window': '[+1,+1]', 'n_days': 2717, 'days_in_window': 125, 'transient_days_in_window': 16, 'days_out': 2592, 'transient_days_out': 300, 'RR_any': 1.106, 'fisher_p': 0.668, 'p_shift': 0.795, 'RR_observing_schedule_alone': 1.095, 'fisher_p_schedule': 0.67, 'p_shift_schedule': 0.794, 'observing_days': 319}
+H2 variants 504 testable 492 sig 29 min p 0.010
+            cut       tests    stat   window      RR  n_plates_in_window  p_shift
+56          all          UK  median  [-1,+1]   0.000                   5    0.048
+68          all          UK  median   [0,+2]   0.000                   3    0.048
+90          all  US_Pacific    mean  [-1,+1]   3.037                   2    0.018
+93          all  US_Pacific    mean    [0,0]   4.798                   1    0.036
+99          all  US_Pacific    mean   [0,+1]   3.037                   2    0.033
+102         all  US_Pacific    mean   [0,+2]   2.744                   3    0.026
+169    prob>0.5        USSR     any  [+1,+1]   0.617                  11    0.039
+172    prob>0.5        USSR     any   [0,+1]   0.770                  28    0.046
+178    prob>0.5        USSR     any  [-3,+3]   0.836                  59    0.034
+180    prob>0.5          UK    mean  [-1,+1]   0.157                   5    0.045
+192    prob>0.5          UK    mean   [0,+2]   0.134                   3    0.038
+216    prob>0.5  US_Pacific    mean  [-1,+1]   7.313                   2    0.010
+219    prob>0.5  US_Pacific    mean    [0,0]  13.861                   1    0.046
+225    prob>0.5  US_Pacific    mean   [0,+1]   7.313                   2    0.026
+228    prob>0.5  US_Pacific    mean   [0,+2]   5.361                   3    0.019
+286    prob>0.7         USA     any  [-3,+3]   1.173                 113    0.048
+304    prob>0.7        USSR     any  [-3,+3]   0.780                  59    0.031
+318    prob>0.7          UK    mean   [0,+2]   0.069                   3    0.039
+342    prob>0.7  US_Pacific    mean  [-1,+1]  10.680                   2    0.015
+351    prob>0.7  US_Pacific    mean   [0,+1]  10.680                   2    0.033
+354    prob>0.7  US_Pacific    mean   [0,+2]   7.554                   3    0.030
+402  within2deg         USA    mean  [+1,+1]   1.863                  18    0.019
+405  within2deg         USA    mean   [0,+1]   1.553                  38    0.038
+431  within2deg        USSR  median  [-3,+3]   0.554                  59    0.032
+434  within2deg          UK  median  [-1,+1]   0.000                   5    0.050
+446  within2deg          UK  median   [0,+2]   0.000                   3    0.050
+456  within2deg   US_Nevada    mean  [+1,+1]   1.924                  17    0.036
+468  within2deg  US_Pacific    mean  [-1,+1]   2.086                   2    0.037
+471  within2deg  US_Pacific    mean    [0,0]   3.352                   1    0.047
+==================== v1.0
+H1 O 423 null 425.11 R1 0.995 lo 0.887 hi 1.119 p_exact 0.494 R2 1.016 R3 1.001 nrel 12
+plates with shadow area (f_unif>0): 9 with O>0: 8 changing (var>0): 7
+variance shares: [['XE415', 336, 183, 209.0, 0.68], ['XE356', 102, 33, 13.375, 0.168], ['XE413', 158, 16, 11.5, 0.056], ['XE369', 94, 45, 45.375, 0.055]]
+effective plates 1/sum s^2 = 2.01
+C1 keys ['C1a', 'C1a_glint_image_shadow_prob', 'C1b', 'C1c'] {'C1b': {'fp_rate_005': 0.0625, 'fp_rate_two_sided': None, 'n': 400, 'p_quantiles': [0.041908091908091916, 0.23826173826173824, 0.5369630369630369, 0.7834665334665335, 0.9590909090909091]}, 'C1c': {'-20': {'mean_R1': 0.7724197696142706, 'det_rate': 0.95}, '0': {'mean_R1': 0.7576881784275368, 'det_rate': 0.92}, '20': {'mean_R1': 0.856344093495788, 'det_rate': 0.63}}}
+LOO R1 min XE356 0.947 max XE415 1.112
+mixed rows 4 spatial-cut rows in old file 72
+cells 348 sig 24 by alt {25000: 23, 8629: 1} min p 0.0045
+     alt_km   r_km     model  clock                 cut      R1       p
+30     8629  15000  cylinder    end                 all  0.9833  0.0475
+73    25000  31371     umbra    end            prob>0.5  0.8726  0.0290
+74    25000  31371     umbra    end            prob>0.7  0.8360  0.0295
+91    25000  31371  cylinder    mid            prob>0.5  0.8538  0.0470
+92    25000  31371  cylinder    mid            prob>0.7  0.8042  0.0370
+97    25000  31371  cylinder    end            prob>0.5  0.8872  0.0245
+98    25000  31371  cylinder    end            prob>0.7  0.8533  0.0325
+109   25000  31371  penumbra  start            prob>0.5  0.8352  0.0285
+110   25000  31371  penumbra  start            prob>0.7  0.8048  0.0475
+115   25000  31371  penumbra    mid            prob>0.5  0.8689  0.0345
+116   25000  31371  penumbra    mid            prob>0.7  0.8230  0.0310
+120   25000  31371  penumbra    end                 all  0.9275  0.0300
+121   25000  31371  penumbra    end            prob>0.5  0.8987  0.0175
+122   25000  31371  penumbra    end            prob>0.7  0.8813  0.0150
+124   25000  31371  penumbra    end     drop_offcentre5  0.9281  0.0375
+125   25000  31371  penumbra    end  drop_biggest_plate  0.9271  0.0315
+127   25000  31371  penumbra   ctrl            prob>0.5  0.8600  0.0455
+128   25000  31371  penumbra   ctrl            prob>0.7  0.8168  0.0405
+308   25000  31371     umbra    end          within2deg  0.9390  0.0064
+309   25000  31371     umbra    end     within2deg_disk  0.9601  0.0045
+324   25000  31371  cylinder    end          within2deg  0.9432  0.0051
+325   25000  31371  cylinder    end     within2deg_disk  0.9655  0.0436
+340   25000  31371  penumbra    end          within2deg  0.9523  0.0132
+342   25000  31371  penumbra    end               dec>0  0.9249  0.0277
+GEO cells 120 sig 0 R1 range 0.811-1.057
+excess two-sided 1
+H2 plates 644 nights 313 RR 1.084 p 0.64 lunar 0.60 year 0.67 block 0.52 inwin 52 (112)
+S2a_any 1.012 0.49
+S2a_median_split 1.114 0.54
+S2b_replication {'window': '[-1,+1]', 'n_days': 2718, 'days_in_window': 350, 'transient_days_in_window': 52, 'days_out': 2368, 'transient_days_out': 257, 'RR_any': 1.369, 'fisher_p': 0.03, 'p_shift': 0.192, 'RR_observing_schedule_alone': 1.353, 'fisher_p_schedule': 0.039, 'p_shift_schedule': 0.182, 'observing_days': 312}
+S2b_replication_dayafter {'window': '[+1,+1]', 'n_days': 2718, 'days_in_window': 125, 'transient_days_in_window': 22, 'days_out': 2593, 'transient_days_out': 287, 'RR_any': 1.59, 'fisher_p': 0.03, 'p_shift': 0.131, 'RR_observing_schedule_alone': 1.574, 'fisher_p_schedule': 0.043, 'p_shift_schedule': 0.127, 'observing_days': 312}
+H2 variants 504 testable 492 sig 21 min p 0.020
+            cut       tests    stat   window     RR  n_plates_in_window  p_shift
+56          all          UK  median  [-1,+1]  0.000                   5    0.045
+68          all          UK  median   [0,+2]  0.000                   3    0.045
+90          all  US_Pacific    mean  [-1,+1]  2.744                   3    0.023
+155    prob>0.5         USA  median   [0,+1]  1.746                  45    0.032
+158    prob>0.5         USA  median   [0,+2]  1.648                  57    0.042
+166    prob>0.5        USSR     any    [0,0]  0.676                  16    0.049
+180    prob>0.5          UK    mean  [-1,+1]  0.157                   5    0.042
+192    prob>0.5          UK    mean   [0,+2]  0.134                   3    0.035
+216    prob>0.5  US_Pacific    mean  [-1,+1]  5.361                   3    0.020
+281    prob>0.7         USA  median   [0,+1]  1.682                  45    0.044
+284    prob>0.7         USA  median   [0,+2]  1.602                  57    0.045
+286    prob>0.7         USA     any  [-3,+3]  1.178                 110    0.045
+301    prob>0.7        USSR     any   [0,+2]  0.742                  33    0.049
+304    prob>0.7        USSR     any  [-3,+3]  0.787                  57    0.039
+318    prob>0.7          UK    mean   [0,+2]  0.069                   3    0.037
+342    prob>0.7  US_Pacific    mean  [-1,+1]  7.554                   3    0.028
+399  within2deg         USA    mean    [0,0]  1.879                  17    0.021
+431  within2deg        USSR  median  [-3,+3]  0.576                  57    0.044
+434  within2deg          UK  median  [-1,+1]  0.000                   5    0.048
+446  within2deg          UK  median   [0,+2]  0.000                   3    0.048
+453  within2deg   US_Nevada    mean    [0,0]  1.944                  16    0.035
+diag_weighting.json
+  ctrl/cylinder {'O': 314, 'N': 107875, 'frac_obs': 0.0, 'ctrl_frac_unweighted': 0.01, 'E_unweighted': 669.33, 'E_weighted': 453.67, 'ratio_unweighted': 0.47, 'ratio_weighted': 0.69}
+  ctrl/umbra {'O': 294, 'N': 107875, 'frac_obs': 0.0, 'ctrl_frac_unweighted': 0.0, 'E_unweighted': 494.36, 'E_weighted': 333.86, 'ratio_unweighted': 0.59, 'ratio_weighted': 0.88}
+  start/cylinder {'O': 286, 'N': 107875, 'frac_obs': 0.0, 'ctrl_frac_unweighted': 0.0, 'E_unweighted': 492.66, 'E_weighted': 336.13, 'ratio_unweighted': 0.58, 'ratio_weighted': 0.85}
+  start/umbra {'O': 264, 'N': 107875, 'frac_obs': 0.0, 'ctrl_frac_unweighted': 0.0, 'E_unweighted': 456.98, 'E_weighted': 314.87, 'ratio_unweighted': 0.58, 'ratio_weighted': 0.84}
+  mid/cylinder {'O': 329, 'N': 107875, 'frac_obs': 0.0, 'ctrl_frac_unweighted': 0.01, 'E_unweighted': 562.31, 'E_weighted': 383.64, 'ratio_unweighted': 0.59, 'ratio_weighted': 0.86}
+  mid/umbra {'O': 307, 'N': 107875, 'frac_obs': 0.0, 'ctrl_frac_unweighted': 0.0, 'E_unweighted': 518.14, 'E_weighted': 363.94, 'ratio_unweighted': 0.59, 'ratio_weighted': 0.84}
+diag_weighting_dss.json
+  ctrl/cylinder {'O': 435, 'N': 107875, 'frac_obs': 0.0, 'ctrl_frac_unweighted': 0.01, 'E_unweighted': 669.33, 'E_weighted': 453.67, 'ratio_unweighted': 0.65, 'ratio_weighted': 0.96}
+  ctrl/umbra {'O': 382, 'N': 107875, 'frac_obs': 0.0, 'ctrl_frac_unweighted': 0.01, 'E_unweighted': 623.47, 'E_weighted': 420.86, 'ratio_unweighted': 0.61, 'ratio_weighted': 0.91}
+  start/cylinder {'O': 349, 'N': 107875, 'frac_obs': 0.0, 'ctrl_frac_unweighted': 0.01, 'E_unweighted': 591.19, 'E_weighted': 398.75, 'ratio_unweighted': 0.59, 'ratio_weighted': 0.88}
+  start/umbra {'O': 322, 'N': 107875, 'frac_obs': 0.0, 'ctrl_frac_unweighted': 0.01, 'E_unweighted': 560.61, 'E_weighted': 380.83, 'ratio_unweighted': 0.57, 'ratio_weighted': 0.85}
+  mid/cylinder {'O': 466, 'N': 107875, 'frac_obs': 0.0, 'ctrl_frac_unweighted': 0.01, 'E_unweighted': 671.03, 'E_weighted': 470.37, 'ratio_unweighted': 0.69, 'ratio_weighted': 0.99}
+  mid/umbra {'O': 423, 'N': 107875, 'frac_obs': 0.0, 'ctrl_frac_unweighted': 0.01, 'E_unweighted': 621.77, 'E_weighted': 422.7, 'ratio_unweighted': 0.68, 'ratio_weighted': 1.0}

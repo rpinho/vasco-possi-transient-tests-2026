@@ -33,11 +33,14 @@ def load():
         cx, cy = (xi.max() + xi.min()) / 2, (eta.max() + eta.min()) / 2
         h = max(np.abs(xi - cx).max(), np.abs(eta - cy).max())
         t = np.array(T[reg])
-        t0 = Time(p['t_decoded_utc'], scale='utc'); E = float(p['exposure_min'])
+        # A5: corrected UT dates by default; VASCO_DATES=dss reproduces v1.0 (DSS dates)
+        dss = os.environ.get('VASCO_DATES', 'corrected') == 'dss'
+        t0 = Time(p['t_decoded_utc'] if dss else p['t_utc'], scale='utc'); E = float(p['exposure_min'])
+        shift = 0 if dss else int(p['day_shift'])
         P.append(dict(reg=reg, ra0=ra0, dec0=dec0, cx=cx, cy=cy, h=h, E=E,
                       ra=t[:, 0], dec=t[:, 1], prob=t[:, 2], cra=c[:, 0], cdec=c[:, 1],
                       clock=dict(start=t0.isot, mid=(t0 + E / 2 * u.min).isot, end=(t0 + E * u.min).isot,
-                                 ctrl=ctime[reg])))
+                                 ctrl=(Time(ctime[reg], scale='utc') + shift * u.day).isot)))
     return P
 
 

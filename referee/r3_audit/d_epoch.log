@@ -1,0 +1,29 @@
+plates with epoch 635
+Epoch - date (days), median |.|: DSS 0.94 corrected 0.10
+shift -1 n 3 median Epoch-DSS 0.85, Epoch-corrected 1.85 corrected closer: 0
+shift 0 n 154 median Epoch-DSS 0.00, Epoch-corrected 0.00 corrected closer: 0
+shift 1 n 478 median Epoch-DSS 0.98, Epoch-corrected -0.02 corrected closer: 433
+    region         dss_date_obs                t_utc  day_shift        ep       e_cor
+96   XE098  1955-03-16T11:25:00  1955-03-17T11:15:00          1  1955.373   60.717809
+100  XE102  1954-07-28T04:75:00  1954-07-29T04:45:00          1  1954.491  -30.003453
+126  XE128  1955-02-13T09:23:00  1955-02-14T09:13:48          1  1953.122 -730.354484
+214  XE217  1952-08-22T05:53:00  1952-08-23T05:31:48          1  1950.370 -830.105887
+426  XE431  1952-01-29T09:68:00  1952-01-30T09:40:48          1  1952.007  -26.786331
+562  XE570  1950-07-10T07:27:00  1950-07-11T07:16:12          1  1950.442  -29.993446
+576  XE584  1951-08-10T10:40:00  1951-08-09T10:24:00         -1  1951.609    1.852935
+579  XE587  1954-10-30T06:48:00  1954-10-29T06:28:48         -1  1954.831    2.046401
+595  XE603  1953-01-01T08:72:00  1953-01-01T08:43:12          0  1954.001  365.251668
+XE010 shift 1 Epoch-DSS 0.08 d, Epoch-corrected -0.92 d
+XE255 shift -1 Epoch-DSS 0.16 d, Epoch-corrected 1.16 d
+XE321 shift 0 Epoch-DSS 1.04 d, Epoch-corrected 1.04 d
+XE389 shift 1 Epoch-DSS -0.17 d, Epoch-corrected -1.17 d
+XE464 shift 1 Epoch-DSS 0.15 d, Epoch-corrected -0.85 d
+XE468 shift 1 Epoch-DSS -0.08 d, Epoch-corrected -1.08 d
+XE471 shift 1 Epoch-DSS -0.13 d, Epoch-corrected -1.13 d
+XE472 shift 1 Epoch-DSS 0.02 d, Epoch-corrected -0.98 d
+XE541 shift 1 Epoch-DSS 0.10 d, Epoch-corrected -0.90 d
+XE562 shift 0 Epoch-DSS 1.03 d, Epoch-corrected 1.03 d
+XE574 shift 1 Epoch-DSS 1.01 d, Epoch-corrected 0.01 d
+XE584 shift -1 Epoch-DSS 0.85 d, Epoch-corrected 1.85 d
+XE587 shift -1 Epoch-DSS 1.05 d, Epoch-corrected 2.05 d
+XE636 shift 0 Epoch-DSS 0.85 d, Epoch-corrected 0.85 d

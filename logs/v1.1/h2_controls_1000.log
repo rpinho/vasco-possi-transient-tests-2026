@@ -1,0 +1,2 @@
+WARNING: Tried to get polar motions for times before IERS data is valid. Defaulting to polar motion from the 50-yr mean for those. This may affect precision at the arcsec level. Please check your astropy.utils.iers.conf.iers_auto_url and point it to a newer version if necessary. [astropy.coordinates.builtin_frames.utils]
+{'C2a_detection_rate': 0.718, 'C2a_mean_RR': 1.4569926862962306, 'C2b_fp_rate': 0.052, 'pass_C2a': False, 'pass_C2b': True}

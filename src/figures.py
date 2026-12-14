@@ -9,11 +9,14 @@ plt.rcParams.update({'font.size': 10, 'axes.edgecolor': '#c8c8c8', 'axes.labelco
 
 # Fig 1: transients in Earth's shadow vs two expectations
 d = json.load(open(f'{ROOT}/results/diag_weighting.json'))
-groups = [('start/cylinder', 'Decoded start clock, cylinder\n(reproduces the published 349)'), ('mid/umbra', 'Mid-exposure, umbra\n(geometry of our frozen primary)')]
-fig, ax = plt.subplots(figsize=(7.2, 4.0))
+dss = json.load(open(f'{ROOT}/results/diag_weighting_dss.json'))
+groups = [(dss, 'start/cylinder', 'Published geometry, DSS dates\n(reproduces the published 349)'),
+          (d, 'start/cylinder', 'Published geometry,\ncorrected UT dates'),
+          (d, 'mid/umbra', 'Mid-exposure, umbra, UT dates\n(geometry of our frozen primary)')]
+fig, ax = plt.subplots(figsize=(8.4, 4.2))
 w = 0.26
-for i, (k, lab) in enumerate(groups):
-    v = d[k]
+for i, (src, k, lab) in enumerate(groups):
+    v = src[k]
     bars = [(v['E_unweighted'], GRAY, 'Expected, every plate weighted equally'),
             (v['E_weighted'], ORANGE, 'Expected, plates weighted by their transient counts'),
             (v['O'], BLUE, 'Observed in shadow')]
@@ -21,13 +24,13 @@ for i, (k, lab) in enumerate(groups):
         x = i + (j - 1) * (w + 0.02)
         ax.bar(x, val, w, color=c, label=name if i == 0 else None)
         ax.text(x, val + 8, f'{val:.0f}', ha='center', va='bottom', color=TXT, fontsize=9)
-ax.set_xticks([0, 1]); ax.set_xticklabels([g[1] for g in groups])
+ax.set_xticks(range(len(groups))); ax.set_xticklabels([g[2] for g in groups], fontsize=8.5)
 ax.set_ylabel('Transients in shadow (GEO, 42,164 km)')
 ax.yaxis.grid(True, color='#ececec'); ax.set_axisbelow(True)
 ax.legend(frameon=False, loc='upper right', fontsize=8.5)
 ax.set_ylim(0, 900)
 ax.set_title('Earth shadow: two expectations for the same observed count (post hoc, descriptive)', loc='left', fontsize=10.5, color=TXT)
-fig.text(0.01, 0.01, 'Not the frozen test. The frozen primary uses the plate-symmetry null (423 vs 425.1).', fontsize=7.5, color=TXT2)
+fig.text(0.01, 0.01, f"Not the frozen test. The frozen primary (plate-symmetry null, UT dates) gives {json.load(open(f'{ROOT}/results/h1_primary.json'))['O']} vs {json.load(open(f'{ROOT}/results/h1_primary.json'))['null_mean']:.1f}.", fontsize=7.5, color=TXT2)
 fig.tight_layout(rect=(0, 0.04, 1, 1)); fig.savefig(f'{ROOT}/results/fig1_shadow_expectations.png', dpi=160)
 
 # Fig 2: H2 shift-null distribution

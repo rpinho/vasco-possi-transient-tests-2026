@@ -10,7 +10,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SEED = 20261213
-START, END = D.date(1949, 11, 19), D.date(1957, 12, 19)
+START, END = D.date(1949, 11, 19), D.date(1957, 12, 19)   # v1.0: span of the DSS plate dates
+if os.environ.get('VASCO_DATES', 'corrected') != 'dss':
+    START, END = D.date(1949, 11, 20), D.date(1957, 12, 20)   # A5: span of the corrected UT plate dates
 END_PUB = D.date(1957, 4, 28)       # 2,718-day calendar window of Bruehl & Villarroel 2025
 WINDOWS = {'[-1,+1]': (-1, 1), '[0,0]': (0, 0), '[+1,+1]': (1, 1), '[0,+1]': (0, 1), '[0,+2]': (0, 2), '[-3,+3]': (-3, 3)}
 SYNODIC = 29.530589
@@ -25,14 +27,28 @@ def decode(s):
     return D.datetime.fromisoformat(d) + D.timedelta(hours=int(hh) + int(cc) / 100)
 
 
-def load_plates():
+def load_plates(dates=None):
+    """dates: 'corrected' (default, A5) or 'dss' (v1.0). Corrected UT = decoded DSS time + day shift: the shift from the
+    DSS header (data/plates.csv) where there is one, else the same hour-angle rule on the plate list (J2000 centre)."""
+    dates = dates or os.environ.get('VASCO_DATES', 'corrected')
     rows = []
     for l in open(f'{ROOT}/data/raw/SurveyPlateList.utf8.txt'):
-        m = re.search(r'POSSI-E\s+(XE(\d+)[AB]?)\s+(\S+)\s+(\S+)\s.*?(\d{4}-\d\d-\d\dT\d\d:\d\d)', l)
+        m = re.search(r'POSSI-E\s+(XE(\d+)[AB]?)\s+(\S+)\s+(\S+)\s.*?(\d{4}-\d\d-\d\dT\d\d:\d\d)\S*\s+(\S+)', l)
         if not m: continue
         reg, num = m.group(1), int(m.group(2))
         t = decode(m.group(5))
-        rows.append(dict(reg=reg, num=num, t=t, date=t.date()))
+        rows.append(dict(reg=reg, num=num, t=t, date=t.date(), ra=float(m.group(3)), dec=float(m.group(4)), ha=float(m.group(6))))
+    if dates == 'dss':
+        return rows
+    hdr = {r['region']: int(r['day_shift']) for r in csv.DictReader(open(f'{ROOT}/data/plates.csv'))}
+    rest = [r for r in rows if r['reg'] not in hdr]
+    if rest:
+        from datefix import day_shift
+        sh, _ = day_shift([r['t'].isoformat() for r in rest], [r['ra'] for r in rest], [r['dec'] for r in rest],
+                          [r['ha'] for r in rest], 'J2000')
+        for r, d in zip(rest, sh): hdr.setdefault(r['reg'], int(d))
+    for r in rows:
+        r['day_shift'] = hdr[r['reg']]; r['t'] = r['t'] + D.timedelta(days=r['day_shift']); r['date'] = r['t'].date()
     return rows
 
 

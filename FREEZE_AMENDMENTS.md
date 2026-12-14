@@ -55,3 +55,34 @@ stopped and not reported. The defect-only control C3b is reported if it finishes
   at a radius of 25,000 km. The four mixed-clock rows in h1_variants.csv are diagnostics outside the 348 cells. The
   frozen H1 joint rule (p < 0.05 and the R1 range below 1) is reported next to the p-only control rate. This ledger
   summarises the main deviations; it is not a complete line-by-line inventory.
+
+## A5 — 2026-12-14, plate dates (correction after release v1.0; written before any corrected statistic)
+Prior work we missed: Ryan P. Burke (GitHub `historical-plate-transient-analysis`, 2026-08-20) and Justin Omps (Zenodo
+10.5281/zenodo.23405425 and 10.5281/zenodo.23420179, Oct 2026) published the DSS decimal-hour decoding before us, and
+both say the DSS date is the local date the night began, not the UT date. We checked this ourselves:
+- Against the 1960 Palomar plate catalogue (VizieR VI/25, `data/raw/vizier_VI25/`), whose times are Pacific Standard
+  Time with the night's starting date: the decoded DSS time matches VI/25 + 8 h to 0.2 min on every plate, and the DSS
+  date is one day early on 473 of 635 plates (all years except 1953, where 145 plates already carry the UT date).
+- Independently of VI/25, the header's own hour angle: median |HA + OBSHA| is 3.69 min on those 473 plates at the DSS
+  date and 0.42 min one day later (3.94 min is the sidereal drift per day). On the other plates it is 0.40 min.
+Rule (fixed now): each plate's UT start = decoded DSS time + d days, with d in {-1, 0, +1} chosen to minimise
+|HA + OBSHA| from the header (plate list for plates without a DSS header). VI/25 is a cross-check, not an input.
+Everything that depends on dates is rerun with this rule and the same code, draws and seeds: H1 controls, primary,
+variants, spatial rows, robustness and weighting diagnostics, and all of H2. The VASCO catalog's own timestamps carry
+the same one-day error, so "349 reproduced" remains a reproduction of the published analysis at the published
+(DSS) dates; the corrected counts are reported next to it. The v1.0 results are kept in results/v1.0_dss_dates/.
+A5 addendum (same day, before any corrected statistic): two plates have header hour angles that fit no date (best
+residual > 30 min: XE217, 419 min, whose VI/25 match is a different night; XE389, 51 min, malformed DATE-OBS). For
+those the rule falls back to the year's majority convention (+1 day; 0 in 1953). Elsewhere the header rule and VI/25
+disagree on 17 plates by one day; on 4 of them (1949) VI/25's own hour angle agrees with the header, and the header
+rule is kept for all 17 (results/date_check_VI25.csv, results/VI25_selfcheck.csv).
+A5 results (2026-12-14, after the rerun): verdicts unchanged (H1 not detected, H2 not detected, H3 inconclusive and
+not date-dependent). The numbers are in REPORT.md "Correction (v1.1)" and results/v11_summary.json.
+A5 erratum (2026-12-14, after referee round 3). Three statements above are wrong in detail: the VI/25 time of day
+matches on 626 of 635 plates, not every plate; VI/25 also has the DSS date already in UT on most 1949 plates, 6 in
+1954 and 2 of 4 in 1957, not only in 1953; and the 17 disagreements are 12 by one day, 2 by two days and 3 gross.
+XE217's DSS header is a copy of XE001A's record (its VI/25 date, 1950-05-16 UT, is right), so the fallback leaves it
+about 2.3 years off. The A5 addendum and the rule code were committed together with the corrected results (91e3283);
+only the A5 text predates them (238d1d5), so "before any corrected statistic" is author-reported. Details and the
+referee's sensitivity run are in REPORT.md "Correction (v1.1)".
+

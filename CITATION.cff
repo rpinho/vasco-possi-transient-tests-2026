@@ -6,7 +6,8 @@ authors:
     given-names: Ricardo
     orcid: "https://orcid.org/0009-0006-2744-2599"
 license: CC-BY-4.0
-date-released: 2026-12-13
-doi: "10.5281/zenodo.25160788"
+version: "1.1"
+date-released: 2026-12-14
+doi: "10.5281/zenodo.25160787"
 repository-code: "https://github.com/rpinho/vasco-possi-transient-tests-2026"
 keywords: [POSS-I, VASCO, plate transients, Earth shadow, nuclear tests, technosignatures, null result]

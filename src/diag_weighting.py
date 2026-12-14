@@ -30,5 +30,8 @@ for clock in ('ctrl', 'start', 'mid'):
                                        E_unweighted=N * fsum / len(P), E_weighted=Ew,
                                        ratio_unweighted=O / (N * fsum / len(P)), ratio_weighted=O / Ew if Ew else None,
                                        shadow_plates=per)
+        if clock == 'ctrl' and model == 'cylinder' and os.environ.get('VASCO_DATES', 'corrected') != 'dss':
+            out[f'{clock}/{model}']['note'] = ('A5: mixed dates. The expectation uses the archive in_earth_shadow flags, computed at '
+                                               'the DSS dates; the observed count uses UT dates. Not comparable; not quoted.')
         print(clock, model, {k: (round(v, 4) if isinstance(v, float) else v) for k, v in out[f'{clock}/{model}'].items() if k != 'shadow_plates'}, flush=True)
-json.dump(out, open(f'{ROOT}/results/diag_weighting.json', 'w'), indent=1)
+json.dump(out, open(f"{ROOT}/results/diag_weighting{'_dss' if os.environ.get('VASCO_DATES') == 'dss' else ''}.json", 'w'), indent=1)

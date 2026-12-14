@@ -47,6 +47,15 @@ d = (ts - t0).to_value('min')
 print('SVO transient time - DSS DATE-OBS (min): median %.2f, min %.2f max %.2f; vs -EXP/2: median %.2f' % (np.median(d), d.min(), d.max(), np.median(d + exp/2)))
 print('frac with SVO transient time == DATE-OBS - EXP/2 within 1 min:', np.mean(np.abs(d + exp/2) < 1))
 print('exposure_min distribution:', dict(zip(*np.unique(exp, return_counts=True))))
+# A5: date correction from the header's own hour angle (headers are EQUINOX 2000)
+import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from datefix import day_shift
+sh, res = day_shift([r['t_decoded_utc'] for r in rows], [r['ra_c_hdr'] for r in rows], [r['dec_c_hdr'] for r in rows],
+                    [r['obsha_h'] for r in rows], 'J2000')
+for r, d, e in zip(rows, sh, res):
+    r['day_shift'] = int(d); r['ha_resid_min'] = round(float(e), 3)
+    r['t_utc'] = (Time(r['t_decoded_utc'], scale='utc') + int(d) * u.day).isot[:19]
+print('A5 day shifts:', dict(zip(*np.unique(sh, return_counts=True))), 'median |HA+OBSHA| after: %.2f min, max %.2f' % (np.nanmedian(np.abs(res)), np.nanmax(np.abs(res))))
 c = SkyCoord([r['ra_c_hdr'] for r in rows]*u.deg, [r['dec_c_hdr'] for r in rows]*u.deg, frame=FK4(equinox='B1950')).transform_to(FK5(equinox='J2000'))
 for r, a, b in zip(rows, c.ra.deg, c.dec.deg): r['ra_c_j2000'] = round(a, 5); r['dec_c_j2000'] = round(b, 5)
 with open(f'{ROOT}/data/plates.csv', 'w', newline='') as f:

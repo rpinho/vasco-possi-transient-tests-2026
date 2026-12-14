@@ -98,3 +98,13 @@ def test_line_finder_known_limitation_projected_spacing():
     x = np.array([0., 9.9, 50, 90]); y = np.array([0., 2, 0, 0])
     L = H.lines_on_plate(x, y)
     assert max(len(s) for s in L) == 3
+
+
+def test_a5_date_shift():
+    """A5: XE002 (DSS 1952-08-21T09:95) is one day early; the header hour angle picks +1 day. 1953 plates keep 0."""
+    import csv, os
+    ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    P = {r['region']: r for r in csv.DictReader(open(f'{ROOT}/data/plates.csv'))}
+    assert P['XE002']['day_shift'] == '1' and P['XE002']['t_utc'] == '1952-08-22T09:57:00'
+    assert P['XE010']['day_shift'] == '1'          # 1953 exception in VI/25 terms, but the header HA says +1
+    assert sum(r['day_shift'] == '1' for r in P.values()) == 478

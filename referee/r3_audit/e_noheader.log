@@ -1,0 +1,11 @@
+XE357 1949-12-21 04:21:00 shift 1 resid 0.50
+XE370 1949-11-25 12:00:00 shift 0 resid -0.13
+XE203 1953-01-10 04:39:00 shift 0 resid -0.46
+XE528 1949-11-23 05:46:12 shift 0 resid 0.38
+XE544 1949-11-30 10:40:48 shift 0 resid 0.34
+XE547 1949-11-30 11:55:12 shift 0 resid 0.86
+XE632 1951-08-23 03:57:00 shift 1 resid 0.36
+XE001B 1952-08-21 08:31:48 shift -1 resid 22.86
+XE001A 1952-08-22 05:31:48 shift 1 resid nan
+corrected first/last POSSI-E 1..643 dates 1949-11-20 1957-12-20 n 644
+plate-list rule vs header rule disagreements: [('XE369', np.int64(0), 1), ('XE008', np.int64(0), 1), ('XE009', np.int64(-1), 0), ('XE010', np.int64(0), 1), ('XE011', np.int64(0), 1), ('XE115', np.int64(0), 1), ('XE541', np.int64(0), 1), ('XE574', np.int64(0), 1)]

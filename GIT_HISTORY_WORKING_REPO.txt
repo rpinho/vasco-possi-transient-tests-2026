@@ -1,3 +1,134 @@
+5591382 2026-12-14 15:17:31 -0500 v1.1: referee round 3 (ACCEPT) and its non-fatal fixes; A5 erratum; scrub local paths from logs
+
+ CITATION.cff                                       |   2 +-
+ FREEZE_AMENDMENTS.md                               |   8 +
+ LAUNCH_FACTS.md                                    |   4 +-
+ PRIOR_ART.md                                       |   2 +-
+ README.md                                          |   5 +-
+ REPORT.md                                          |  67 ++-
+ STATUS.md                                          |   2 +-
+ logs/check_dates_vi25.log                          |   3 +
+ logs/h3_controls.log                               |   2 +-
+ logs/v1.1/diag.log                                 |   2 +-
+ logs/v1.1/h1_controls.log                          |   4 +-
+ referee/R3_REPORT.md                               | 228 ++++++++
+ referee/r3_audit/README.md                         |  10 +
+ referee/r3_audit/a_dates.log                       |  43 ++
+ referee/r3_audit/a_dates.py                        |  80 +++
+ referee/r3_audit/a_dates_headers.csv               | 636 +++++++++++++++++++++
+ referee/r3_audit/a_dates_vi25.csv                  | 636 +++++++++++++++++++++
+ referee/r3_audit/a_dis.log                         |  30 +
+ referee/r3_audit/a_dis.py                          |  16 +
+ referee/r3_audit/b_vi_dates.py                     |  15 +
+ referee/r3_audit/c_numbers.log                     | 130 +++++
+ referee/r3_audit/c_numbers.py                      |  40 ++
+ referee/r3_audit/d_epoch.log                       |  29 +
+ referee/r3_audit/d_epoch.py                        |  22 +
+ referee/r3_audit/e_noheader.log                    |  11 +
+ referee/r3_audit/e_noheader.py                     |  18 +
+ referee/r3_audit/rerun/logs/h1_primary.log         |  28 +
+ referee/r3_audit/rerun/logs/h2_primary.log         | 136 +++++
+ referee/r3_audit/rerun/results/h1_primary.json     | 196 +++++++
+ referee/r3_audit/rerun/results/h2_primary.json     | 131 +++++
+ referee/r3_audit/rerun_vi/data/plates.csv          | 636 +++++++++++++++++++++
+ referee/r3_audit/rerun_vi/h1.log                   |  28 +
+ referee/r3_audit/rerun_vi/h1b.log                  |  28 +
+ referee/r3_audit/rerun_vi/h2.log                   | 139 +++++
+ referee/r3_audit/rerun_vi/h2b.log                  | 139 +++++
+ referee/r3_audit/rerun_vi/results/h1_primary.json  | 196 +++++++
+ referee/r3_audit/rerun_vi/results/h2_primary.json  | 134 +++++
+ .../r3_audit/rerun_vi/results_vi13/h1_primary.json | 196 +++++++
+ .../r3_audit/rerun_vi/results_vi13/h2_primary.json | 134 +++++
+ results/diag_weighting.json                        |   3 +-
+ results/v11_summary.json                           |   3 +-
+ src/diag_weighting.py                              |   3 +
+ 42 files changed, 4145 insertions(+), 30 deletions(-)
+91e3283 2026-12-14 15:07:13 -0500 v1.1: plate dates corrected to UT (A5); rerun of H1/H2 and diagnostics; credit Burke and Omps
+
+ CITATION.cff                               |    3 +-
+ FREEZE_AMENDMENTS.md                       |    7 +
+ LAUNCH_FACTS.md                            |   29 +-
+ PRIOR_ART.md                               |   12 +-
+ README.md                                  |   63 +-
+ REPORT.md                                  |  104 ++-
+ STATUS.md                                  |    5 +
+ data/SHA256SUMS_ALL.txt                    |    5 +-
+ data/plates.csv                            | 1272 +++++++++++++-------------
+ logs/v1.1/chainA.out                       |    1 +
+ logs/v1.1/chainB.out                       |    1 +
+ logs/v1.1/chainC.out                       |    1 +
+ logs/v1.1/diag.log                         |    6 +
+ logs/v1.1/diag_dss.log                     |    6 +
+ logs/v1.1/figures.log                      |    2 +
+ logs/v1.1/h1_controls.log                  |   14 +
+ logs/v1.1/h1_primary.log                   |   24 +
+ logs/v1.1/h1_spatial.log                   |   96 ++
+ logs/v1.1/h1_variants.log                  |  328 +++++++
+ logs/v1.1/h2_controls.log                  |    2 +
+ logs/v1.1/h2_controls_1000.log             |    2 +
+ logs/v1.1/h2_power.log                     |    6 +
+ logs/v1.1/h2_primary.log                   |  132 +++
+ logs/v1.1/h2_variants.log                  |  379 ++++++++
+ logs/v1.1/h2_within2.log                   |    1 +
+ logs/v1.1/robust.log                       |    4 +
+ results/VI25_selfcheck.csv                 |  938 +++++++++++++++++++
+ results/diag_weighting.json                |  216 ++---
+ results/diag_weighting_dss.json            |  338 +++++++
+ results/fig1_shadow_expectations.png       |  Bin 68056 -> 76727 bytes
+ results/fig2_nuclear_shift_null.png        |  Bin 41714 -> 41481 bytes
+ results/h1_controls.json                   |   76 +-
+ results/h1_primary.json                    |  170 ++--
+ results/h1_robust_posthoc.json             |  264 +++---
+ results/h1_variants.csv                    |  638 ++++++-------
+ results/h1_variants_spatial.csv            |  174 ++--
+ results/h2_controls.json                   |    6 +-
+ results/h2_controls_1000.json              |    6 +-
+ results/h2_power_curve.json                |    6 +-
+ results/h2_primary.json                    |  148 +--
+ results/h2_variants.csv                    |  756 ++++++++--------
+ results/h2_variants_within2.csv            |  252 +++---
+ results/v1.0_dss_dates/date_check_VI25.csv |  636 -------------
+ results/v11_summary.json                   | 1346 ++++++++++++++++++++++++++++
+ run_all.sh                                 |    6 +-
+ src/build_plates.py                        |    9 +
+ src/check_dates_vi25.py                    |   64 ++
+ src/datefix.py                             |   36 +
+ src/diag_weighting.py                      |    2 +-
+ src/figures.py                             |   15 +-
+ src/h1_shadow.py                           |    7 +-
+ src/h2_nuclear.py                          |   24 +-
+ src/summarize_v11.py                       |   44 +
+ tests/test_regressions.py                  |   10 +
+ 54 files changed, 5934 insertions(+), 2758 deletions(-)
+238d1d5 2026-12-14 14:57:08 -0500 A5: plate dates are one day early on 473 plates (credit Burke, Omps); correction rule fixed before rerun; v1.0 results archived
+
+ FREEZE_AMENDMENTS.md                               |   16 +
+ data/raw/vizier_VI25/VI_25_nposs.tsv               | 1092 ++++++++++++++++++++
+ results/date_check_VI25.csv                        |  636 ++++++++++++
+ results/v1.0_dss_dates/date_check_VI25.csv         |  636 ++++++++++++
+ results/v1.0_dss_dates/diag_weighting.json         |  338 ++++++
+ .../v1.0_dss_dates/fig1_shadow_expectations.png    |  Bin 0 -> 68056 bytes
+ results/v1.0_dss_dates/fig2_nuclear_shift_null.png |  Bin 0 -> 41714 bytes
+ results/v1.0_dss_dates/h1_controls.json            |   98 ++
+ results/v1.0_dss_dates/h1_primary.json             |  230 +++++
+ results/v1.0_dss_dates/h1_robust_posthoc.json      |  306 ++++++
+ results/v1.0_dss_dates/h1_variants.csv             |  329 ++++++
+ results/v1.0_dss_dates/h1_variants_spatial.csv     |   97 ++
+ results/v1.0_dss_dates/h2_controls.json            |    7 +
+ results/v1.0_dss_dates/h2_controls_1000.json       |    7 +
+ results/v1.0_dss_dates/h2_power_curve.json         |    7 +
+ results/v1.0_dss_dates/h2_primary.json             |  131 +++
+ results/v1.0_dss_dates/h2_variants.csv             |  379 +++++++
+ results/v1.0_dss_dates/h2_variants_within2.csv     |  127 +++
+ results/v1.0_dss_dates/h3_per_plate.csv            |  636 ++++++++++++
+ results/v1.0_dss_dates/h3_power.json               |   37 +
+ results/v1.0_dss_dates/h3_primary.json             |   77 ++
+ 21 files changed, 5186 insertions(+)
+3ec7e42 2026-12-13 12:29:04 -0500 STATUS: released
+
+ .gitignore | 1 +
+ STATUS.md  | 7 ++++++-
+ 2 files changed, 7 insertions(+), 1 deletion(-)
 66028a4 2026-12-13 11:53:58 -0500 Release metadata: DOI badge, CITATION.cff, LAUNCH_FACTS
 
  .gitignore      |  1 +

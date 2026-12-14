@@ -11,4 +11,14 @@
 - H3: INCONCLUSIVE (A3: N-b null changes pair densities; C3a failed). Descriptive numbers only. C3b stopped unfinished (2.5 h on a loaded machine).
 - Referee R1 (codex, clean room): REVISE with 4 FATAL wording/inference items; all addressed in this revision.
 - Referee R2 (fresh clone): ACCEPT, no FATAL. Cheap non-fatal notes applied (wording, control conventions, finite H3
-  power, sample-version wording, run_all, web captures dropped). Next: release.
+  power, sample-version wording, run_all, web captures dropped). Released.
+- RELEASED 2026-12-13: https://github.com/rpinho/vasco-possi-transient-tests-2026 (commit 16cf43f, egress-gate PASS)
+  and DOI 10.5281/zenodo.25160788 (concept 10.5281/zenodo.25160787; doi.org returns 200). Publications row added to
+  rpinho/rpinho (149fe52). No X posts (lane rule).
+- Open (non-fatal, R2): actual plate masks and orientation exchangeability for N1; exposure-integrated shadow; H3 needs a
+  valid clustering-preserving null before any alignment claim; C3b/C3c not completed.
+- 2026-12-14 v1.1 CORRECTION (orchestrator prior-art audit): DSS dates are the local night-start date, one day early on
+  473/635 plates (Burke 2026, Omps 2026 first; verified here against VizieR VI/25 and the header hour angles). A5 rule
+  fixed, everything date-dependent rerun (results/; v1.0 in results/v1.0_dss_dates/). Verdicts unchanged; the 25,000 km
+  variant cluster and the calendar-day RR (1.37 -> 1.18) do not survive. Next: referee r3, README note, Zenodo v1.1.
+- 2026-12-14 referee r3 (Claude clean room; Codex over usage limit until 12-18): ACCEPT, 8 non-fatal, all applied.

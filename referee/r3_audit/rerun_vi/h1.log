@@ -1,0 +1,28 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected <local-path>, got <local-path>
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected <local-path>, got <local-path>
+<local-path>:261: AstropyUserWarning: XDG_CONFIG_HOME is set to <local-path>, but no such file or directory was found. This environment variable will be ignored.
+  return self.find_directory_elements(namespace).join()
+{
+ "O": 307,
+ "null_mean": 335.7415,
+ "null_sd": 29.22460397935274,
+ "z1": -0.9834692719978659,
+ "R1": 0.9143939608299838,
+ "R1_lo": 0.8015665796344648,
+ "R1_hi": 1.0586206896551724,
+ "p1_deficit": 0.24668766561671918,
+ "p1_two": 0.49337533123343835,
+ "p1_exact_deficit": 0.243316650390625,
+ "n_relevant_plates": 10,
+ "E_unif": 331.13800000000003,
+ "R2": 0.9271059195863959,
+ "R2_lo": 0.8148161355986743,
+ "R2_hi": 1.1748257343919857,
+ "E_ctrl": 366.02000000000004,
+ "R3": 0.8387519807660783,
+ "geometry": {
+  "r": 42164.0,
+  "model": "umbra",
+  "clock": "mid"
+ }
+}

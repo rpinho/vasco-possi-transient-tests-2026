@@ -1,8 +1,19 @@
 # Do the POSS-I plate transients behave as the VASCO papers claim? Tests of three claims
 
 Status: unrefereed, not peer-reviewed. A blind AI referee (OpenAI Codex in a clean room, given only this repository)
-reviewed the work in two rounds (round 1: major revision; round 2: accept, with non-fatal notes, most of them applied);
-its reports and audit scripts are in `referee/`. AI agents (Claude) wrote and ran the code at the author's direction.
+reviewed version 1.0 in two rounds (round 1: major revision; round 2: accept, with non-fatal notes, most of them
+applied). The v1.1 date correction was reviewed in a third round by a different referee: Anthropic Claude (Opus 5.5)
+in a clean room, because Codex was over its usage limit. That is the same model family as the analysis agents, so
+round 3 is less independent than rounds 1 and 2. It accepted with non-fatal notes, all applied. Reports and audit
+scripts are in `referee/` (R3_REPORT.md, r3_audit/). AI agents
+(Claude) wrote and ran the code at the author's direction.
+
+**Version 1.1 (2026-12-14): plate dates corrected.** Version 1.0 used the DSS header dates, which on most plates are
+the local date the night began, not the UT date: one day early on 473 of 635 plates. Ryan P. Burke (GitHub, August
+2026) and Justin Omps (Zenodo 10.5281/zenodo.23405425 and .23420179, October 2026) published this, and the
+decimal-hour reading of the times, before us; version 1.0 missed both. The Summary and the section "Correction (v1.1)"
+give the corrected numbers. The detailed H1 and H2 sections below keep the v1.0 numbers (DSS dates) where the
+correction section says so; `results/` holds the corrected outputs and `results/v1.0_dss_dates/` the v1.0 ones.
 
 ## Summary
 
@@ -11,21 +22,22 @@ POSS-I red plates. Inputs: the public catalog of 107,875 transients on 635 plate
 63,500-point control sample, DSS plate headers, the STScI plate list and a public nuclear-test list.
 
 How the tests were registered: FREEZE.md (commit 4c23ad2) fixed the tests, nulls and decision rules before the
-primary statistics were computed. Deviations are listed in FREEZE_AMENDMENTS.md (A1–A4). This is a local git history,
+primary statistics were computed. Deviations are listed in FREEZE_AMENDMENTS.md (A1–A5). This is a local git history,
 not an external time-stamped registration. The H3 sealing in A2 is author-reported: the results were computed and
 written to an ignored folder, and nothing outside the authors' own record shows they were not read.
 
 | Claim | Published | Our frozen primary test | Result |
 |---|---|---|---|
-| Deficit of transients in Earth's shadow at GEO | 349 transients in shadow; 610 of 114,300 random points in shadow, about 576 expected transients, a 39% deficit (PASP 2025) | Per-plate shadow (umbra, 42,164 km, mid-exposure) with a plate-symmetry (dihedral) null | **Not detected.** 423 observed vs 425.1 under the null, R1 = 0.995, p = 0.49 |
-| More transients near nuclear-test dates | RR 1.45 (1.10–1.90) for ±1 day (Sci Rep 2025) | Observing days only (schedule held fixed), shift-permutation null | **Not detected.** RR = 1.08, p = 0.64 |
+| Deficit of transients in Earth's shadow at GEO | 349 transients in shadow; 610 of 114,300 random points in shadow, about 576 expected transients, a 39% deficit (PASP 2025) | Per-plate shadow (umbra, 42,164 km, mid-exposure) with a plate-symmetry (dihedral) null | **Not detected.** 307 observed vs 333.4 under the null, R1 = 0.92, p = 0.28 (v1.0, DSS dates: 423 vs 425.1, p = 0.49) |
+| More transients near nuclear-test dates | RR 1.45 (1.10–1.90) for ±1 day (Sci Rep 2025) | Observing days only (schedule held fixed), shift-permutation null | **Not detected.** RR = 1.07, p = 0.69 (v1.0: 1.08, p = 0.64) |
 | More aligned groups than chance | best group about 3.9σ (PASP 2025) | Line finder vs clustering-preserving null | **Inconclusive.** The null failed its own check (A3) |
 | Correlation with UAP reports | Sci Rep 2025 | — | **Not tested** (UFOCAT is not public) |
 
 "Not detected" means the frozen test did not reach p < 0.05. It is not evidence that no effect exists; the limits of
 each test are given below.
 
-What we found about the published numbers (post hoc, not part of the frozen tests):
+What we found about the published numbers (post hoc, not part of the frozen tests). The bullets below are at the DSS
+dates the published analyses used; the same quantities at UT dates are in "Correction (v1.1)":
 - We reproduce the published 349 transients in shadow exactly (decoded start time, R_E cylinder at 42,164 km).
   There are three different expectations for that count. (1) Every plate weighted equally: 591.2 with the archive's
   control points at decoded times (published: 610 of 114,300 random points, about 576 expected). (2) Each plate's
@@ -42,7 +54,104 @@ What we found about the published numbers (post hoc, not part of the frozen test
   observations, and only three observing days outside the windows had no transients. Under the shift null that keeps
   test campaigns, neither is significant (p = 0.19 and 0.18). On observing days only, the frozen test does not detect
   an association. These are contrasts in this reconstruction. They do not show that the published association is
-  caused by the schedule, or that there is no association.
+  caused by the schedule, or that there is no association. At UT plate dates the calendar-day contrast itself falls to
+  RR 1.18 (Fisher p = 0.28).
+
+## Correction (v1.1): plate dates in UT
+
+**What was wrong.** The DSS and STScI `DATE-OBS` gives the UT time of exposure start (as decimal hours) but, on most
+plates, the date the observing night began at Palomar. Version 1.0 used that date as the UT date. Burke (2026) and
+Omps (2026) described this first; Omps derived corrected times from the 1960 Palomar plate log and checked them with
+known asteroids on the plates. We did not use their tables. Our check:
+- VizieR VI/25 (POSS plate data, Palomar 1960; local Pacific Standard Time with the night's starting date) gives a
+  start time of PST + 8 h equal to the decoded DSS time within 0.2 min on 626 of 635 plates, and a UT date one day
+  later than the DSS date on 473 of 635 (counted by rounding to whole days; four of the 473 are off by 20–25 h).
+  The 9 time-of-day exceptions are XE098 and XE498 (−4 h), XE176 and XE484 (+1 h), XE274, XE342 and XE400 (−1 h),
+  XE389 (−24 min) and XE217 (see below). By VI/25 the DSS date is already the UT date on 145 of 146 plates in 1953,
+  5 of 6 in 1949, 6 in 1954 and 2 of 4 in 1957; for the 1949 plates VI/25's own hour angles favour one day later
+  than its own dates. Three VI/25 rows differ from the headers by a year, two months and 2.3 years.
+  results/date_check_VI25.csv lists every plate. Omps reports 472 plates one day early in the archive; we count 473
+  against the headers by rounding and did not reconcile the one-plate difference.
+- The STScI plate-list Epoch column, a third source we did not use in the rule, agrees: the referee (round 3) found
+  the corrected dates closer on 433 of 478 shifted plates (median |Epoch − date| 0.94 d before, 0.10 d after).
+- Without VI/25, the header's own hour angle: median |HA + OBSHA| is 3.69 min on those 473 plates at the DSS date and
+  0.42 min one day later (sidereal time drifts 3.94 min per day). On the others it is 0.40 min at the DSS date. The
+  3.50 min median that version 1.0 reported was this one-day error.
+
+**Rule (A5).** (The rule text was committed before the rerun; its code and the fallback addendum were committed with
+the results, so "fixed before any corrected statistic" is author-reported, like the A2 sealing.) Each plate's UT start is the decoded DSS time plus d days, d in
+{−1, 0, +1}, chosen to minimise |HA + OBSHA| (src/datefix.py). This gives +1 on 478 of the 635 catalogue plates, 0 on
+154 and −1 on 3; median residual 0.41 min. For the H2 plate list (644 plates including XE001A/B) the same rule runs
+on the STScI plate-list hour angles where there is no DSS header. The observing span moves to 1949-11-20..1957-12-20.
+Weak points of the rule (most found by the round-3 referee):
+- Two plates have header hour angles that fit no date (best residual > 30 min) and take the year's majority
+  convention (+1). XE217's DSS header is a copy of XE001A's plate-list record (same DATE-OBS, hour angle, zenith
+  distance and airmass); VI/25 and the Epoch column put it on 1950-05-16 05:03 UT, so it stays about 2.3 years off, as
+  it was in v1.0 and in the published catalogue. It is outside the GEO screen, so H1 is unaffected; its 174
+  transients sit on the wrong night in H2. XE389 has a malformed DATE-OBS; VI/25 and Epoch give 0, the fallback +1.
+- A −1 shift contradicts the convention itself (the night-start date is never after the UT date). On all three −1
+  plates VI/25 and Epoch disagree: XE255 should be 0; XE584 and XE587 should be +1, so the rule is two days off there.
+  On XE584 the residuals at −1 and 0 tie (−2.0 and +2.0 min). XE001B (no transients) also gets −1, at 22.9 min.
+- 13 plates keep a residual above 1.97 min (half the daily drift) at the chosen shift, and 11 above 4 min (XE284
+  13.7, XE543 12.4, XE509 12.0, XE055 9.1, XE541 8.3, XE574 7.6 min, ...). On these the header cannot choose the date;
+  the rule picks +1 on all of them, and VI/25 disagrees on XE541 and XE574. The 30-minute fallback threshold is far
+  looser than the 3.94 min/day signal.
+- In all, the header rule and VI/25 differ on 17 plates: 12 by one day (XE010, 255, 321, 389, 464, 468, 471, 472,
+  541, 562, 574, 636), 2 by two days (XE584, XE587) and 3 gross VI/25 mismatches (XE217, XE498, XE603). On the 1949
+  plates among them VI/25's own hour angle agrees with the header.
+- Sensitivity (referee, round 3): dating these 14 plates from VI/25 (the 13 clean disagreements plus XE389 at 0) and
+  XE217 at its VI/25 date gives H1 307 vs 335.7, R1 = 0.914, exact p = 0.24; H2 RR 1.07, shift p = 0.70;
+  calendar-day RR 1.15, Fisher p = 0.37. The verdicts do not depend on the disputed plates.
+The control sample's times get the same day shift; their 0–39 minute clock offset is unchanged.
+
+**What changed (frozen tests, same code, draws and seeds).**
+
+| | v1.0 (DSS dates) | v1.1 (UT dates) |
+|---|---|---|
+| H1 primary: O vs null mean, R1, exact p | 423 vs 425.1, 0.995, 0.494 | 307 vs 333.4, 0.921, 0.278 |
+| H1 null range of R1 (central 95%) | 0.887–1.119 | 0.806–1.066 |
+| H1 R2 (uniform), R3 (control sample) | 1.016, 1.001 | 0.934, 0.844 |
+| Plates screened in at GEO; with shadowed area; changing under the symmetries | 12; 9; 7 | 10; 6; 5 |
+| Effective number of plates (largest variance share) | 2.0 (XE415 68%) | 1.2 (XE415 92%) |
+| Leave one plate out, R1 range | 0.947–1.112 | 0.875 (without XE422) – 1.007 (without XE415) |
+| Control C1a: detection at g = 0.33 | 94.5% | 97% |
+| Control C1b: false-positive rate (400 catalogs) | 6.25% | 5.5% |
+| H1 variants: cells with p < 0.05 for a deficit (of 348) | 24 (23 at 25,000 km), smallest p 0.0045 | 4 (2 at 8,629 km, 2 at 18,629 km), smallest p 0.016 |
+| H1 variants at GEO: p < 0.05; R1 range | 0 of 120; 0.81–1.06 | 0 of 120; 0.82–1.00 |
+| H2: plates, observing nights | 644, 313 | 644, 320 |
+| H2 primary RR_mean, shift p (lunar, year, block) | 1.084, 0.64 (0.60, 0.67, 0.52) | 1.071, 0.69 (0.73, 0.73, 0.44) |
+| H2 in-window nights (plates) | 52 (112) | 47 (96) |
+| H2 RR_any, median split | 1.01 (p 0.49), 1.11 (p 0.54) | 1.01 (p 0.64), 1.00 (p 0.99) |
+| H2 controls: false-positive rate; power at 1.45 (1,000 replicates) | 3.7%; 73% | 5.2%; 72% |
+| H2 power curve, RR 1.2 / 1.45 / 1.68 | 18% / 72% / 98% | 18% / 71% / 97% |
+| H2 variants: shift p < 0.05 (of 492 testable) | 21, smallest p 0.020 | 29, smallest p 0.010 |
+
+The H1 variant pattern at 25,000 km that version 1.0 reported as exploratory does not survive the correction: with UT
+dates no cell there reaches p < 0.05. The 4 cells that do are all at the end-of-exposure clock with no catalog cut, at
+8,629 km (umbra, penumbra) and 18,629 km (cylinder, penumbra), R1 = 0.92–0.98, p = 0.016–0.050; none passes the
+Bonferroni threshold (0.00014). In the H2 variants the significant cells are again small subsets in both
+directions: Pacific tests (RR 2.1–13.9 on a few plates), UK tests (0–0.16), USSR tests (0.55–0.84) and four US or
+Nevada cells (1.17–1.92, three of them within 2° of the plate centre). Nothing here changes a verdict.
+
+**Published numbers at UT dates (post hoc).**
+- Shadow count in the published geometry (decoded start time, R_E cylinder at 42,164 km): 349 at the DSS dates (the
+  published number, reproduced exactly), 286 at UT dates. Expectations at UT dates: 492.7 with every plate weighted
+  equally (ratio 0.58), 336.1 count-weighted (14.9% deficit; 398.75 and 12.5% at DSS dates). Omps (2026) found that
+  the VASCO-ML code's ratio stays at 0.64 with corrected dates and that a plate-by-plate expectation gives 0.91.
+- Clock mismatch at UT dates: umbra at the decoded start time 264 vs 314.87 count-weighted (16.2% deficit); taking the
+  expectation at the control sample's clock, 333.86 (20.9%). At DSS dates these were 15.45% and 23.49%.
+- Calendar-day replication with UT plate dates (2,717 days, 1949-11-20..1957-04-28): 47 of 350 window days vs 269 of
+  2,367 other days have transients, RR = 1.18, Fisher p = 0.28, shift-null p = 0.47; "Palomar observed that day"
+  alone gives RR = 1.17 (p = 0.29). The day after a test: 1.11 vs 1.09 from the schedule. At DSS dates this was
+  RR 1.37, Fisher p = 0.03. The test dates are UTC, so the UT plate dates are the matched pairing. We do not know
+  which date convention the published analysis used for plates or tests, so this does not show that the published
+  number came from the date error.
+- The 25,000 km cluster of v1.0 came from misdated geometry; it is not evidence for or against any altitude, and the
+  4 cells significant at UT dates are just as exploratory.
+- `ctrl/cylinder` in results/diag_weighting.json mixes the archive's flags (DSS dates) with UT-date counts and is not
+  used; src/check_control_flags.py stays at the DSS dates on purpose, because it reproduces the archive's own flags.
+- The independent shadow cross-check in crosscheck/ uses the catalog's own timestamps (DSS dates) and checks the
+  geometry, not the dates; it was not rerun.
 
 ## Data
 
@@ -59,6 +168,7 @@ What we found about the published numbers (post hoc, not part of the frozen test
 - Checksums: data/raw/SHA256SUMS (the SVO dumps) and data/SHA256SUMS_ALL.txt (every tracked data file).
 
 ### A clock problem in the plate times
+(v1.0 text; see "Correction (v1.1)" for the date part, found first by Burke 2026 and Omps 2026.)
 The DSS and STScI `DATE-OBS` field stores **decimal hours written as HH:MM**: "09:95" means 09:57:00. 239 of the 635
 plates have "minutes" of 60 or more. The transient catalog decodes this on all 635 plates. The control sample uses the
 raw HH:MM reading, 0 to 39 minutes later (median 19.2 min). Our geometry reproduces the control sample's shadow flags
@@ -71,6 +181,9 @@ decoded time is close to the time the plate's hour angle was recorded, most like
 assumption. Exposures run 40–70 minutes (per-plate values from the headers). Our frozen primary uses mid-exposure.
 
 ## H1. Earth-shadow deficit
+
+(Numbers in the H1 and H2 sections are version 1.0, at the DSS dates. Their v1.1 values are in the table in
+"Correction (v1.1)"; the methods are unchanged.)
 
 **Frozen primary.** Topocentric line of sight from Palomar to a point at geocentric 42,164 km, inside the umbral cone,
 at mid-exposure. Statistic O = transients in shadow. Null N1: for each plate independently apply one of the 8
@@ -193,11 +306,12 @@ tests/test_regressions.py. A catalog-wide count also differs from the published 
 candidates and inspected images.
 
 ## What these tests could and could not see
-- H1 compares where transients sit relative to the shadow within each plate. It detected a planted glint population
-  of a third of the transients 94.5% of the time. It cannot see a population whose plate-level counts, not positions,
-  depend on the shadow, and with about two effective plates it is weak against small deficits.
-- H2 holds the schedule fixed. It has 72% power against a 1.45 count boost and 98% at 1.68. It says nothing about
-  causes.
+- H1 compares where transients sit relative to the shadow within each plate. At UT dates it detected a planted glint
+  population of a third of the transients 97% of the time (94.5% at the DSS dates). It cannot see a population whose
+  plate-level counts, not positions, depend on the shadow, and with about one effective plate (XE415 carries 92% of
+  the null variance) it is weak against small deficits.
+- H2 holds the schedule fixed. At UT dates it has 71% power against a 1.45 count boost and 97% at 1.68. It says
+  nothing about causes.
 - We did not inspect plates, test the copy-plate defect hypothesis directly (Hambly & Blair 2024), or test UAP reports.
 - Nothing here says what the transients are.
 
@@ -208,7 +322,12 @@ used different samples and methods: Watters et al. (2026, PASA) gave a schedule-
 random-plate critique of the shadow test (their quoted RR 1.07, 1.02–1.13, is a different analysis from ours); Hayes
 (2026) used a coverage-adjusted observing-night model; Doherty (2026a) replicated the calendar and shadow analyses
 with different choices and Doherty (2026b) ran a pair-based line search; Hambly & Blair (2024) gave copy-plate
-evidence for emulsion defects. Our additions, as far as the sources we read go: the decimal-hour clock decoding and
-the control-sample clock mismatch, the count-weighted expectation at matched clocks, the within-plate symmetry null,
+evidence for emulsion defects. The decimal-hour reading of the DSS DATE-OBS, and the finding that its date is usually
+the local date the night began rather than the UT date, were published before us by Ryan P. Burke (GitHub
+historical-plate-transient-analysis, August 2026) and Justin Omps (Zenodo 10.5281/zenodo.23405425 and .23420179,
+October 2026). Version 1.0 of this report missed both and presented the decoding as ours; Omps's corrected-date
+within-plate shadow test (ratio 0.98) came first. Our additions, as far as the sources we read go: the control-sample
+clock mismatch, the count-weighted expectation at matched clocks (Omps's plate-by-plate expectation, ratio 0.91,
+is a close relative and came first), the within-plate symmetry null,
 and a shift null that keeps the observing schedule. Full notes in PRIOR_ART.md. Data from the SVO archive of
 vanishing objects in POSS I red images (Spanish Virtual Observatory, CAB CSIC-INTA) and the STScI Digitized Sky Survey.

@@ -9,12 +9,14 @@ mkdir -p logs results/sealed
 PY=".venv/bin/python -I"
 $PY -m pytest -q tests
 $PY src/build_plates.py
+$PY src/check_dates_vi25.py > logs/check_dates_vi25.log   # A5 cross-check against VizieR VI/25
 $PY src/check_control_flags.py > logs/check_control_flags.log
 $PY src/h1_shadow.py controls
 $PY src/h1_shadow.py primary
 $PY src/h1_shadow.py variants
 $PY src/h1_shadow.py spatial         # R1: spatial cuts with N2/N3 on the same support
-$PY src/diag_weighting.py          # post hoc
+$PY src/diag_weighting.py          # post hoc (UT dates)
+VASCO_DATES=dss $PY src/diag_weighting.py   # v1.1: the published 349 at the DSS dates -> results/diag_weighting_dss.json
 $PY src/robust_h1.py               # post hoc
 $PY src/h2_nuclear.py controls
 $PY src/h2_nuclear.py controls_1000
@@ -30,3 +32,5 @@ cp results/sealed/h3_primary.json results/h3_primary.json
 $PY src/h3_perplate.py           # descriptive, after A3
 $PY crosscheck/shadow_xc.py > logs/crosscheck.log   # writes crosscheck/RESULTS_rerun.md
 $PY src/figures.py
+$PY src/summarize_v11.py         # v1.0 vs v1.1 comparison (needs results/v1.0_dss_dates/)
+# v1.0 behaviour (DSS dates) for any step: prefix VASCO_DATES=dss

@@ -1,0 +1,6 @@
+WARNING: Tried to get polar motions for times before IERS data is valid. Defaulting to polar motion from the 50-yr mean for those. This may affect precision at the arcsec level. Please check your astropy.utils.iers.conf.iers_auto_url and point it to a newer version if necessary. [astropy.coordinates.builtin_frames.utils]
+1.2 0.184
+1.45 0.713
+1.68 0.972
+2.0 1.0
+3.0 1.0
